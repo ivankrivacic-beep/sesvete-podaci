@@ -1,0 +1,31 @@
+name: Avioni
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # GitHub ne dopušta češće; stvarno kašnjenje je često 5-15 min
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: planes
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Dohvati zrakoplove
+        run: python scripts/fetch_planes.py
+        env:
+          HOME_LAT: ${{ secrets.HOME_LAT }}
+          HOME_LON: ${{ secrets.HOME_LON }}
+      - name: Objavi na granu data
+        run: scripts/publish.sh out/planes.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
