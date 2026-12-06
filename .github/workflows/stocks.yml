@@ -1,4 +1,4 @@
-name: Dionica KODT
+name: Dionice
 
 on:
   schedule:
@@ -6,12 +6,15 @@ on:
     - cron: "*/15 7-15 * * 1-5"
     - cron: "30 16 * * 1-5"      # zaključna cijena nakon zatvaranja burze
   workflow_dispatch:
+  push:
+    paths:
+      - "stocks-list.json"       # čim promijenite popis dionica, odmah se osvježi
 
 permissions:
   contents: write
 
 concurrency:
-  group: kodt
+  group: stocks
   cancel-in-progress: true
 
 jobs:
@@ -26,9 +29,9 @@ jobs:
         run: |
           pip install playwright
           playwright install --with-deps chromium
-      - name: Pročitaj cijenu
-        run: python scripts/fetch_kodt.py
+      - name: Pročitaj cijene
+        run: python scripts/fetch_stocks.py
       - name: Objavi na granu data
-        run: scripts/publish.sh out/kodt.json
+        run: scripts/publish.sh out/stocks.json
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
