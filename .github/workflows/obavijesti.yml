@@ -1,0 +1,34 @@
+name: Obavijesti
+
+on:
+  schedule:
+    - cron: "20,50 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: obavijesti
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pošalji obavijesti
+        run: python scripts/notify.py
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          HOME_LAT: ${{ secrets.HOME_LAT }}
+          HOME_LON: ${{ secrets.HOME_LON }}
+      - name: Zapamti što je javljeno
+        run: |
+          [ -f out/notified.json ] && scripts/publish.sh out/notified.json
+          exit 0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
