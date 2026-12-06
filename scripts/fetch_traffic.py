@@ -53,6 +53,9 @@ def parse_roads(text):
     keep = [s for s in sents if re.search(r"unutrašnjost|poledic|magl|zastoj|kolnik|vidljivost|snijeg|oluja|vjetar", s, re.I)
             and not re.search(r"Jadransk|DC8|Senj|Karlobag|Pelješ|Dalmaci|autobus[ae]? na kat", s)]
     body = t[start:]
+    end = re.search(r"(?:Vremenski uvjeti|Željeznički promet|Granični prijelazi|Pomorski promet) Ažurirano", body)
+    if end:                                  # samo dio o autocestama i državnim cestama
+        body = body[:end.start()]
     # razdvoji na dionice prema naslovima (A3 Bregana-..., DC1 Macelj-...)
     parts = re.split(r"(?=\b(?:A\d{1,2}|DC\d{1,3}) [A-ZČĆŠŽĐ][\wČĆŠŽĐčćšžđ.]*(?:[-–][A-ZČĆŠŽĐ][\wČĆŠŽĐčćšžđ.]*)+)", body)
     items, seen = [], set()
@@ -65,7 +68,7 @@ def parse_roads(text):
             cut = re.search(r" (?:DC\d{1,3}|A\d{1,2}) [A-ZČĆŠŽĐ]", p[20:])
             if cut:
                 p = p[:20 + cut.start()]
-            if len(p) < 60 or not re.search(ROAD_LOCAL, p):
+            if len(p) < 60 or not re.search(ROAD_LOCAL, p) or re.search(r"prijevozi? tereta|Luka Ploče|vlak \d+", p):
                 continue
             if road and not p.startswith(road):
                 p = f"{road}: {p}" if not p.startswith("IZVANREDNI") else f"{road}: izvanredni prijevoz{p[len('IZVANREDNI PRIJEVOZ'):]}"
