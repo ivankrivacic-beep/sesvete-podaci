@@ -55,3 +55,4 @@ with sync_playwright() as p:
     br.close()
 OUT.write_text(json.dumps(res, ensure_ascii=False, indent=1))
 print("ok", len(res["requests"]))
+# pokrenuto 19:02

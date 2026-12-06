@@ -1,6 +1,9 @@
 name: Probni rad izvora
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "scripts/probe_sources.py"
 permissions:
   contents: write
 jobs:
