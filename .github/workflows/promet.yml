@@ -1,0 +1,46 @@
+name: Promet i upozorenja
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/fetch_alerts.py"     # promjena skripte odmah osvježi podatke
+      - "scripts/fetch_traffic.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: promet
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instaliraj preglednik
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+      - name: Upozorenja (Meteoalarm)
+        run: python scripts/fetch_alerts.py
+        continue-on-error: true
+      - name: Promet (HŽPP, HAK, Grad Zagreb)
+        run: python scripts/fetch_traffic.py
+        continue-on-error: true
+        env:
+          HOME_LAT: ${{ secrets.HOME_LAT }}
+          HOME_LON: ${{ secrets.HOME_LON }}
+      - name: Objavi na granu data
+        run: |
+          [ -f out/alerts.json ] && scripts/publish.sh out/alerts.json
+          [ -f out/traffic.json ] && scripts/publish.sh out/traffic.json
+          exit 0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
