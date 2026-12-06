@@ -6,7 +6,7 @@
   * zatvorene ulice: otvoreni podaci Grada Zagreba, poredane po udaljenosti od kuće
 Koordinate kuće čitaju se iz tajni HOME_LAT i HOME_LON. Samo prikaz podataka.
 """
-import json, math, os, re, sys
+import html, json, math, os, re, sys
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -113,17 +113,22 @@ def main():
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         br = p.chromium.launch()
-        for key, url, fn in (("rail", HZPP, parse_rail), ("roads", HAK, parse_roads)):
-            pg = br.new_page(locale="hr-HR")
-            try:
-                pg.goto(url, wait_until="networkidle", timeout=60000)
-                pg.wait_for_timeout(1500)
-                result[key] = fn(pg.inner_text("body"))
-            except Exception as e:
-                errors.append(f"{key}: {e}")
-            finally:
-                pg.close()
+        pg = br.new_page(locale="hr-HR")
+        try:                                # HŽPP stranica se crta skriptom, treba preglednik
+            pg.goto(HZPP, wait_until="networkidle", timeout=60000)
+            pg.wait_for_timeout(1500)
+            result["rail"] = parse_rail(pg.inner_text("body"))
+        except Exception as e:
+            errors.append(f"rail: {e}")
+        finally:
+            pg.close()
         br.close()
+    try:                                    # HAK izvješće je običan HTML (preglednik ne vraća skriveni tekst)
+        raw = urlopen(Request(HAK, headers={"User-Agent": "Mozilla/5.0"}), timeout=40).read().decode("utf-8", "replace")
+        raw = re.sub(r"<(script|style).*?</\1>", " ", raw, flags=re.S)
+        result["roads"] = parse_roads(html.unescape(re.sub(r"<[^>]+>", " ", raw)))
+    except Exception as e:
+        errors.append(f"roads: {e}")
     try:
         rows = json.loads(urlopen(Request(ZG, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())
         cl = parse_closures(rows, lat, lon, now)

@@ -32,7 +32,7 @@ def parse_time(s):
 def parse(xml_bytes, now=None):
     now = now or datetime.now(timezone.utc)
     root = ET.fromstring(xml_bytes)
-    areas, alerts = set(), []
+    areas, alerts, seen = set(), [], {}
     for e in root.findall("a:entry", NS):
         area = (e.findtext("cap:areaDesc", "", NS) or "").strip()
         areas.add(area)
@@ -50,10 +50,15 @@ def parse(xml_bytes, now=None):
         if not lvl:
             continue
         kind = next((hr for k, hr in TYPES if k in low), event)
-        alerts.append({"area": area, "event": event, "level": lvl, "level_hr": LEVELS[lvl][0],
+        key = (lvl, event, onset, expires)
+        if key in seen:                      # isto upozorenje stiže za više područja/šifri
+            seen[key]["areas"].append(area) if area not in seen[key]["areas"] else None
+            continue
+        alerts.append({"areas": [area], "event": event, "level": lvl, "level_hr": LEVELS[lvl][0],
                        "rank": LEVELS[lvl][1], "type": kind,
                        "onset": onset.isoformat() if onset else None,
                        "expires": expires.isoformat() if expires else None})
+        seen[key] = alerts[-1]
     alerts.sort(key=lambda a: (-a["rank"], a["onset"] or ""))
     return {"updated": now.isoformat(), "feed_updated": root.findtext("a:updated", "", NS),
             "alerts": alerts, "areas_seen": sorted(areas)}
