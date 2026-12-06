@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Snimka zrakoplova u krugu od 10 km oko kuće -> out/planes.json.
+"""Snimka zrakoplova u krugu od 25 km oko kuće -> out/planes.json.
 
 Koordinate dolaze iz tajni HOME_LAT i HOME_LON. Pokušava redom tri javna
 izvora (adsb.fi, adsb.lol, airplanes.live). Ovo je SNIMKA, ne prikaz uživo:
@@ -13,8 +13,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 OUT = Path("out/planes.json")
-RADIUS_KM = 10
-NM = 6  # malo veći upit od 10 km (5,4 nm), pa se točno filtrira ispod
+RADIUS_KM = 25
+NM = 15  # malo veći upit od 25 km (13,5 nm), pa se točno filtrira ispod
 
 
 def haversine(lat1, lon1, lat2, lon2):
