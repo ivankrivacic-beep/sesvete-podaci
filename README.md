@@ -9,7 +9,6 @@ Nadzorna ploča (`sesvete-dashboard-v2.html`) ih čita preko raw.githubuserconte
 | Avioni | `fetch_planes.py` | `planes.json` | adsb.lol | 5 min (GitHub kasni) |
 | Dionice | `fetch_stocks.py` | `stocks.json` | Zagrebačka burza | radnim danom |
 | Sava | `fetch_sava.py` | `sava.json` | Hrvatske vode (vodostaji.voda.hr) | 30 min |
-| Obavijesti | `notify.py` | `notified.json` (što je već javljeno) | šalje na ntfy.sh | 30 min |
 | Promet i upozorenja | `fetch_alerts.py`, `fetch_traffic.py` | `alerts.json`, `traffic.json` | Meteoalarm (DHMZ), HŽPP, HAK, Grad Zagreb | 30 min |
 
 ## Kako dodati novi izvor podataka
@@ -33,11 +32,3 @@ Nadzorna ploča (`sesvete-dashboard-v2.html`) ih čita preko raw.githubuserconte
 - Prije automatskog čitanja stranica (burza, HŽ, HAK) pročitajte njihove uvjete korištenja.
 - Tajne `HOME_LAT` i `HOME_LON` (Settings → Secrets → Actions) ne stavljajte u kod, repozitorij je javan.
 - Podaci o dionici kasne 15 minuta i služe samo za pregled, ne za trgovanje.
-
-## Obavijesti na mobitel (ntfy)
-
-1. Na mobitel instalirajte aplikaciju **ntfy** i pretplatite se na temu s dugim nasumičnim imenom (npr. `sesvete-k7x2p9qm4w`).
-2. U repozitoriju: **Settings → Secrets and variables → Actions → New repository secret**, ime `NTFY_TOPIC`, vrijednost je to isto ime teme.
-3. Radni tijek **Obavijesti** pokrenite jednom ručno. Stigne poruka "Obavijesti su uključene".
-4. Što se javlja i pragovi (mraz, porast Save) su na vrhu `scripts/notify.py`.
-Ime teme je ujedno i lozinka: tko ga zna, može čitati i slati. Poruke ne sadrže osobne podatke.
