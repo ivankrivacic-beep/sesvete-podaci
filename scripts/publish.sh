@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Objavljuje jednu JSON datoteku na granu "data" (jedan jedini commit, bez povijesti).
-# Upotreba: scripts/publish.sh out/planes.json
+# Upotreba: scripts/publish.sh out/sava.json
 # Ostale datoteke na grani "data" ostaju netaknute.
 set -euo pipefail
 
