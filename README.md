@@ -6,7 +6,6 @@ Nadzorna ploča (`sesvete-dashboard-v2.html`) ih čita preko raw.githubuserconte
 | Radni tijek | Skripta | Datoteka na grani `data` | Izvor | Koliko često |
 |---|---|---|---|---|
 | Potresi | `fetch_quakes.py` | `quakes.json` | EMSC | 15 min |
-| Avioni | `fetch_planes.py` | `planes.json` | adsb.lol | 5 min (GitHub kasni) |
 | Dionice | `fetch_stocks.py` | `stocks.json` | Zagrebačka burza | radnim danom |
 | Sava | `fetch_sava.py` | `sava.json` | Hrvatske vode (vodostaji.voda.hr) | 30 min |
 | Promet i upozorenja | `fetch_alerts.py`, `fetch_traffic.py` | `alerts.json`, `traffic.json` | Meteoalarm (DHMZ), HŽPP, HAK, Grad Zagreb | 30 min |
