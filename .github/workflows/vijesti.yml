@@ -1,20 +1,29 @@
-name: Probni rad vijesti
+name: Vijesti iz Sesveta
+
 on:
+  schedule:
+    - cron: "12,42 * * * *"
   workflow_dispatch:
   push:
     paths:
-      - "scripts/probe_news.py"
+      - "scripts/fetch_news.py"
+
 permissions:
   contents: write
+
+concurrency:
+  group: vijesti
+  cancel-in-progress: true
+
 jobs:
-  probe:
+  update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python scripts/probe_news.py
-      - run: scripts/publish.sh out/probe-news.json
+      - run: python scripts/fetch_news.py
+      - run: scripts/publish.sh out/news.json
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
