@@ -31,9 +31,14 @@ def parse(text, symbol):
     """Vadi brojke iz teksta stranice. Diže grešku ako cijenu ne nađe."""
     t = re.sub(r"[ \t ]+", " ", text)
     price = re.search(rf"({NUM})\s*EUR\s*({SIGN}?\d+,\d+)\s*%", t)
-    if not price:
-        raise ValueError("cijena i promjena nisu pronađene")
-    out = {"price": num(price.group(1)), "change_pct": num(price.group(2)), "currency": "EUR"}
+    if price:
+        out = {"price": num(price.group(1)), "change_pct": num(price.group(2)), "currency": "EUR"}
+    else:
+        # slabo likvidna dionica (npr. JNAF): stranica pokazuje cijenu bez postotka promjene
+        only = re.search(rf"({NUM})\s*EUR", t)
+        if not only:
+            raise ValueError("cijena i promjena nisu pronađene")
+        out = {"price": num(only.group(1)), "change_pct": 0.0, "currency": "EUR"}
 
     def grab(pattern, conv=num):
         m = re.search(pattern, t)
