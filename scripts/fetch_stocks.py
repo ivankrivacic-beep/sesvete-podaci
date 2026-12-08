@@ -55,7 +55,13 @@ def read_stock(browser, s):
         page.goto(url, wait_until="networkidle", timeout=60000)
         page.wait_for_selector("text=EUR", timeout=30000)
         page.wait_for_timeout(1500)
-        data = parse(page.inner_text("body"), s["symbol"])
+        body = page.inner_text("body")
+        try:
+            data = parse(body, s["symbol"])
+        except ValueError:
+            print("--- tekst stranice", s["symbol"], "---")
+            print(re.sub(r"\s+", " ", body)[:1500])
+            raise
     finally:
         page.close()
     data.update({"symbol": s["symbol"], "name": s["name"], "isin": s["isin"], "url": url})
