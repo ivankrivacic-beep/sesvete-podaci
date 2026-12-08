@@ -1,4 +1,14 @@
 [
+  {"symbol": "ADRS2", "name": "Adris grupa (povlaštena)", "isin": "HRADRSPA0009"},
+  {"symbol": "ATGR", "name": "Atlantic Grupa", "isin": "HRATGRRA0003"},
+  {"symbol": "DLKV", "name": "Dalekovod", "isin": "HRDLKVRA0006"},
+  {"symbol": "ERNT", "name": "Ericsson Nikola Tesla", "isin": "HRERNTRA0000"},
+  {"symbol": "HPB", "name": "Hrvatska poštanska banka", "isin": "HRHPB0RA0002"},
+  {"symbol": "HT", "name": "Hrvatski Telekom", "isin": "HRHT00RA0005"},
+  {"symbol": "JNAF", "name": "Janaf", "isin": "HRJNAFRA0000"},
   {"symbol": "KODT", "name": "Končar D&ST", "isin": "HRKODTRA0007"},
+  {"symbol": "RIVP", "name": "Valamar Riviera", "isin": "HRRIVPRA0000"},
+  {"symbol": "SPAN", "name": "Span", "isin": "HRSPANRA0007"},
+  {"symbol": "TOK", "name": "Tokić", "isin": "HRTOK0RA0001"},
   {"symbol": "ZABA", "name": "Zagrebačka banka", "isin": "HRZABARA0009"}
 ]
