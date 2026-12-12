@@ -1,0 +1,17 @@
+{
+ "price": 4940.0,
+ "change_pct": 0.82,
+ "currency": "EUR",
+ "last_trade_date": "04.12.2026",
+ "high_52w": 4950.0,
+ "low_52w": 3500.0,
+ "month_pct": 6.24,
+ "month_index_pct": 1.08,
+ "market_open": false,
+ "updated": "2026-12-06T00:10:48+00:00",
+ "symbol": "KODT",
+ "name": "Končar D&ST",
+ "isin": "HRKODTRA0007",
+ "source": "Zagrebačka burza (odgoda 15 min)",
+ "url": "https://zse.hr/hr/papir/310?isin=HRKODTRA0007"
+}

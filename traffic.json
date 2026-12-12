@@ -1,0 +1,109 @@
+{
+ "updated": "2026-12-12T12:14:40.801492+00:00",
+ "rail": {
+  "updated": "12.12.2026 u 11:54",
+  "title": "Dnevne obavijesti za 12. prosinca 2026.",
+  "notices": [
+   {
+    "text": "Zbog tehničkih poteškoća na relaciji Novska i Hrvatska Dubica pruga je zatvorena za promet vlakova do opoziva.",
+    "local": false
+   },
+   {
+    "text": "Zbog tehničkih poteškoća, putnici vlakova bit će prevezeni autobusom:",
+    "local": false
+   },
+   {
+    "text": "5003 Sunja 12.36 - Novska 13.26",
+    "local": false
+   },
+   {
+    "text": "Dana 15. prosinca, zbog tehničkih poteškoća, putnici vlakova bit će prevezeni autobusom:",
+    "local": false
+   },
+   {
+    "text": "5824 Šibenik 10.51 – Unešić 11.52",
+    "local": false
+   },
+   {
+    "text": "5827 Unešić 11.57 – Šibenik 13.31",
+    "local": false
+   },
+   {
+    "text": "Od 14 do 31. prosinca, izuzev vikenda i blagdana, zbog tehničkih poteškoća, putnici vlaka bit će prevezeni autobusom:",
+    "local": false
+   },
+   {
+    "text": "5829 Perković 13.26 – Šibenik 13.56",
+    "local": false
+   },
+   {
+    "text": "Obavijest o zamjenskom prijevozu autobusom",
+    "local": false
+   }
+  ]
+ },
+ "roads": {
+  "updated": "12.12.2026. 13:14",
+  "summary": "",
+  "local": [
+   "DC218 Bjelopolje-Donji Lapac. IZVANREDNI PROMETNI DOGAĐAJI: pješak na autocesti A3 na kraku 5 čvora Lučko na kolniku u smjeru Bregane. Vozi se uz ograničenje brzine od 60 km/h. Molimo korisnike za oprez Predmet na autocesti A1 između 26+000 km i 27+000 km , između čvora Jastrebarsko i čvora Karlovac na kolniku u…",
+   "A3: do 17. prosinca između čvorova Zagreb zapad i čvora Samobor (od 9. km do 5. km) u smjeru Bregane vozi se jednim trakom uz ograničenje brzine",
+   "A3: do 31. prosinca zbog prometnog rasterećenja privoza čvoru Zagreb zapad (Jankomir) iz smjera Lipovca (A3) u smjeru Grada Zagreba, iz smjera Bregane (A3) i Maclja (A2) u smjeru Zagreba (most Sava - Jankomir), prometuje se jednim prometnim trakom uz privremeno regulaciju prometa",
+   "A3: do 20. prosinca od 23:30 do 04:00 u jednom noćnom terminu u maksimalnom trajanju od 15 minuta zaustavljat će se promet u zoni čvora Zagreb zapad iz smjera Lipovca (A3) te iz smjera autoceste A2 (Maclja) u smjeru Grada Zagreba",
+   "A4: do 18. prosinca zbog radova između čvorova Sesvete i Sveta Helena u smjeru Goričana od 90. km do 89. km, do 13:00 sati vozi se samo pretjecajnim trakom, a nakon 13:00 sati zbog očekivanog povećanja prometa, ponovno se prometuje po dva prometna traka",
+   "DC1: do 31. prosinca zbog izvanrednog održavanja ceste (i cestovnih objekata) kod trgovačkog centra u Zaprešiću vozi se uz privremenu regulaciju prometa, jednim suženim prometnim trakom",
+   "DC546: izvanredni prijevoz izvanredni prijevoz kretat će se gradskim cestama po gradu Zagrebu od Carinskog terminala na Jankomiru, autocestom A1 od čvora Lučko do čvora Karlovac i državnom cestom DC1 od Karlovca do Plitvičkih jezera. Početak prijevoza planiran je u ponedjeljak 14.12.2026 u 23:00h. od 14.",
+   "DC546: do 27. prosinca, u vremenu od 23:00 sata do 05:00 sati, u jednom noćnom terminu, doći će do privremenog, kratkotrajnog zaustavljanja prometa (maksimalno trajanje 15 minuta) zbog prolaska izvanrednog prijevoza na autocesti A3 u zoni čvora Lučko (smjer Lipovljani), na autocesti A4 u zoni NP Sveta Helena u oba…",
+   "DC546: do 31. prosinca, u vremenu od 23:00 sata do 05:00 sati, u jednom noćnom terminu, doći će do privremenog, kratkotrajnog zaustavljanja prometa (maksimalno trajanje 15 minuta) zbog prolaska izvanrednog prijevoza na autocesti A3 u zoni čvora Zagreb zapad (smjer Lučko), na autocesti A3 u zoni čvora Lučko (smjer…",
+   "DC546: do 12. prosinca u 05:30 kreću se dva izvanredna prijevoz rutom: Zagreb (Jankomir) – Josipa Lončara – Kreše Golika – Kovinska – Priobalna - Podsusedski most - ŽC3063/0001- Rakitje - Ježdovečka ulica - LC31103 - LC31102 - DC1 - Jastrebarsko - Zagrebačka – Kralja Tomislava - Domobranska ulica - Dr. Vladka…"
+  ]
+ },
+ "closures": {
+  "total": 7,
+  "nearest": [
+   {
+    "street": "Ivanjorečka cesta",
+    "why": "radovi",
+    "until": "2026-12-14T03:00:00+00:00",
+    "km": 2.5
+   },
+   {
+    "street": "Sajmišna cesta",
+    "why": "radovi",
+    "until": "2026-12-15T13:00:00+00:00",
+    "km": 8.4
+   },
+   {
+    "street": "Velika cesta",
+    "why": "radovi",
+    "until": "2027-03-29T18:00:00+00:00",
+    "km": 11.8
+   },
+   {
+    "street": "Velika cesta",
+    "why": "radovi",
+    "until": "2027-03-15T14:24:00+00:00",
+    "km": 11.8
+   },
+   {
+    "street": "Horvaćanska cesta",
+    "why": "radovi",
+    "until": "2026-12-13T07:22:00+00:00",
+    "km": 12.8
+   },
+   {
+    "street": "Bijenik",
+    "why": "radovi",
+    "until": "2026-12-20T17:00:00+00:00",
+    "km": 13.1
+   },
+   {
+    "street": "Strmečka cesta",
+    "why": "radovi",
+    "until": "2026-12-13T07:22:00+00:00",
+    "km": 20.6
+   }
+  ]
+ },
+ "errors": []
+}

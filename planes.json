@@ -1,0 +1,22 @@
+{
+ "updated": "2026-12-07T21:43:41+00:00",
+ "source": "adsb.fi",
+ "radius_km": 25,
+ "aircraft": [
+  {
+   "hex": "48c2ab",
+   "flight": "RYR85AC",
+   "type": "B38M",
+   "reg": "SP-RZL",
+   "alt_ft": 37000,
+   "ground": false,
+   "gs_kt": 420.3,
+   "track": 34.82,
+   "vrate": -64,
+   "lat": 45.8309,
+   "lon": 16.1246,
+   "dist_km": 1.7,
+   "bearing": 54
+  }
+ ]
+}
