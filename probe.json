@@ -1,0 +1,511 @@
+{
+ "plain": [
+  {
+   "url": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-croatia",
+   "status": 200,
+   "type": "application/atom+xml; charset=utf-8",
+   "len": 126030,
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\" xmlns:cap=\"urn:oasis:names:tc:emergency:cap:1.2\">\n  <link rel=\"hub\" href=\"https://pubsubhubbub.appspot.com/\"/>\n  <link type=\"application/atom+xml\" rel=\"self\" href=\"https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-croatia\"/>\n  <link type=\"text/html\" rel=\"alternate\" href=\"https://meteoalarm.org\"/>\n  <rights>Copyright © 2026 MeteoAlarm.Org. Licensed under terms equivalent to CC BY 4.0, with additional requirements for redistributing outlined in our Terms and Conditions.</rights>\n  <generator>MeteoAlarm Producer Server</generator>\n  <logo>https://feeds.meteoalarm.org/images/logo.svg</logo>\n  <author>\n    <name>meteoalarm.org</name>\n    <uri>https://meteoalarm.org</uri>\n    <email>meteoalarm@geosphere.at</email>\n  </author>\n  <id>tag:meteoalarm.org,2021-02-19:HR</id>\n  <title>MeteoAlarm - Alerting Europe for Extreme Weather</title>\n  <updated>2026-12-06T18:35:17.404193Z</updated>\n  <entry>\n    <cap:geocode>\n      <valueName>EMMA_ID</valueName>\n      <value>HR806</value>\n    </cap:geocode>\n    <link title=\"South Dalmatia region\" href=\"https://meteoalarm.org?geocode=EMMA_ID:HR806\" hreflang=\"en\"/>\n    <cap:areaDesc>South Dalmatia region</cap:areaDesc>\n    <cap:event>Yellow wind warning</cap:event>\n    <cap:sent>2026-12-06T16:51:47+00:00</cap:sent>\n    <cap:expires>2026-12-06T22:59:59+00:00</cap:expires>\n    <cap:effective>2026-12-06T16:51:47+00:00</cap:effective>\n    <cap:onset>2026-12-05T23:01:01+00:00</cap:onset>\n    <cap:certainty>Likely</cap:certainty>\n    <cap:severity>Moderate</cap:severity>\n    <cap:urgency>Future</cap:urgency>\n    <cap:scope>Public</cap:scope>\n    <cap:message_type>Update</cap:message_type>\n    <cap:status>Actual</cap:status>\n    <cap:identifier>2.49.0.0.191.0.HR.261206175147_0_yellow_HR806</cap:identifier>\n    <link type=\"application/cap+xml\" href=\"https://feeds.meteoalarm.org/api/v1/warnings/feeds-croatia/b40fdad5-77eb-43b1-a1e6-b78c5299e524\"/>\n    <link title=\"Croatia\" rel=\"related\" href=\"https://meteoalarm.org?region=HR\" hreflang=\"en\"/>\n    <author>\n      <name>meteoalarm.org</name>\n      <uri>https://meteoalarm.org</uri>\n    </author>\n    <published>2026-12-06T16:51:47Z</published>\n    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-croatia/b40fdad5-77eb-43b1-a1e6-b78c5299e524?index_info=1&amp;index_area=0&amp;index_geocode=0</id>\n    <title>Yellow Wind Warning issued for Croatia - South Dalmatia region</title>\n    <updated>2026-12-06T16:51:47Z</updated>\n  </entry>\n  <entry>\n    <cap:geocode>\n      <valueName>EMMA_ID</valueName>\n      <value>HR803</value>\n    </cap:geocode>\n    <link title=\"Velebit channel region\" href=\"https://meteoalarm.org?geocode=EMMA_ID:HR803\" hreflang=\"en\"/>\n    <cap:areaDesc>Velebit channel region</cap:areaDesc>\n    <cap:event>Yellow wind warning</cap:event>\n    <cap:sent>2026-12-06T16:51:47+00:00</cap:sent>\n    <cap:expires>2026-12-06T22:59:59+00:00</cap:expires>\n    <cap:effective>2026-12-06T16:51:47+00:00</cap:effective>\n    <cap:onset>2026-12-05T23:01:01+00:00</cap:onset>\n    <cap:certainty>Likely</cap:certainty>\n    <cap:severity>Moderate</cap:severity>\n    <cap:urgency>Future</cap:urgency>\n    <cap:scope>Public</cap:scope>\n    <cap:message_type>Update</cap:message_type>\n    <cap:status>Actual</cap:status>\n    <cap:identifier>2.49.0.0.191.0.HR.261206175147_0_yellow_HR803</cap:identifier>\n    <link type=\"application/cap+xml\" href=\"https://feeds.meteoalarm.org/api/v1/warnings/feeds-croatia/4f8",
+   "text": null
+  },
+  {
+   "url": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-rss-croatia",
+   "status": 200,
+   "type": "application/rss+xml; charset=utf-8",
+   "len": 666,
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\" xmlns:atom=\"http://www.w3.org/2005/Atom\">\n  <channel>\n    <title>MeteoAlarm Croatia</title>\n    <link>https://meteoalarm.org?region=HR</link>\n    <description>This RSS feed has been deprecated. Please use the Atom feed instead: https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-croatia</description>\n    <language>en</language>\n    <lastBuildDate>Sun, 06 Dec 2026 19:03:56 GMT</lastBuildDate>\n    <pubDate>Sun, 06 Dec 2026 19:03:56 GMT</pubDate>\n    <atom:link href=\"https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-croatia\" rel=\"alternate\" type=\"application/atom+xml\"/>\n  </channel>\n</rss>\n",
+   "text": null
+  },
+  {
+   "url": "https://data.zagreb.hr/dataset/7ff5514d-0a1f-4f6c-86bd-8ed9a3c55eee/resource/e48b6992-add0-45a1-ae95-c5d97d8db259/download/data.json",
+   "status": 200,
+   "type": "application/json",
+   "len": 4759,
+   "head": "[{\"type\": \"ROAD_CLOSED\", \"street\": \"Velika cesta\", \"subtype\": \"ROAD_CLOSED_CONSTRUCTION\", \"polyline\": \"45.737554428473 16.002486412932 45.737554428473 16.002475687261 45.738547359849 16.003162990313 45.739621879726 16.003892335952 45.740696378924 16.004643132934 45.740898547194 16.004820106508 45.74117184758 16.00510969963 45.741344063574 16.005367115738 45.741467609504 16.005645983188 45.741587411356 16.005978478994 45.741654799786 16.006257346444 45.741673518779 16.006514762552 45.741669774981 16.006761452989 45.741639824586 16.006890161043 45.741546229499 16.007163665658\", \"direction\": \"BOTH_DIRECTIONS\", \"expectedEndTime\": \"2027-03-29T18:00:00+00:00\", \"expectedStartTime\": \"2026-11-07T07:00:00+00:00\"}, {\"type\": \"ROAD_CLOSED\", \"street\": \"Velika cesta\", \"subtype\": \"ROAD_CLOSED_CONSTRUCTION\", \"polyline\": \"45.737599357347 16.002517339813 45.738325702452 16.003053623371 45.739291651923 16.003664986628 45.740405819253 16.004434039917 45.74110966484 16.005077580187 45.741454096681 16.005570961061 45.741603848993 16.00602143925 45.741663749805 16.006429014754 45.741693700187 16.006686430862 45.74158887378 16.007008200997\", \"direction\": \"BOTH_DIRECTIONS\", \"expectedEndTime\": \"2027-03-15T14:24:00+00:00\", \"expectedStartTime\": \"2026-11-07T07:00:00+00:00\"}, {\"type\": \"ROAD_CLOSED\", \"street\": \"Strmečka cesta\", \"subtype\": \"ROAD_CLOSED_CONSTRUCTION\", \"polyline\": \"45.699472464437 15.901749297273 45.699757207356 15.901588412206 45.699910818066 15.901507969672 45.700023215879 15.901422164303 45.700094401043 15.90135244744 45.700439085821 15.900961052225 45.700809994242 15.9005052112 45.701027292981 15.900306786283 45.701518085302 15.899990378984 45.70210253466 15.899749051383 45.702588810133 15.899567201537 45.702761145099 15.899535024524 45.70288102998 15.899620829893 45.703038378495 15.89977098929 45.703308117776 15.900028405398 45.703967474986 15.900596865969 45.704184761453 15.900854282077 45.704417032261 15.901111698185 45.704619331855 15.901176052212 45.704746705298 15.901122423857\", \"direction\": \"BOTH_DIRECTIONS\", \"expectedEndTime\": \"2026-12-07T07:22:00+00:00\", \"expectedStartTime\": \"2026-11-19T07:22:00+00:00\"}, {\"type\": \"ROAD_CLOSED\", \"street\": \"Ivanjorečka cesta\", \"subtype\": \"ROAD_CLOSED_CONSTRUCTION\", \"polyline\": \"45.799844268859 16.11396896911 45.799844268859 16.11396896911 45.799833049171 16.114345324981 45.799810609789 16.11456520124 45.799709632458 16.114951325402 45.799488977654 16.115557325823 45.79933190082 16.115964901327 45.798456750352 16.118346000326\", \"direction\": \"BOTH_DIRECTIONS\", \"expectedEndTime\": \"2026-12-14T03:00:00+00:00\", \"expectedStartTime\": \"2026-11-24T07:00:00+00:00\"}, {\"type\": \"ROAD_CLOSED\", \"street\": \"Sajmišna cesta\", \"subtype\": \"ROAD_CLOSED_CONSTRUCTION\", \"polyline\": \"45.769911712972 16.022443771526 45.76991919678 16.022443771526 45.76978006375 16.022652983747 45.769697741604 16.022787094198 45.769581742011 16.022990942083 45.769454516373 16.023178696714 45.769331032389 16.023382544599 45.768948105414 16.02397084243 45.768689908972 16.024367809364 45.768278288983 16.024988293702 45.768079961905 16.025336980874 45.767581022587 16.026086211205 45.76702345279 16.027030348819 45.766563172851 16.027801036862 45.766129084227 16.0284948349 45.765608921856 16.029476523399 45.76472768697 16.030941009521 45.763183362678 16.033673286329 45.761636501273 16.036434173584 45.760393990968 16.038815975189 45.759825121595 16.040167808533 45.759166423495 16.042066812515 45.759196364487 16.041991710663 45.758597541606 16.043740510941 45.758",
+   "text": null
+  },
+  {
+   "url": "https://hak.hr/info/stanje-na-cestama",
+   "status": 200,
+   "type": "text/html; charset=utf-8",
+   "len": 146427,
+   "head": "\r\n\r\n<html lang=\"hr\" xml:lang=\"hr\">\r\n<head>\r\n    <meta charset=\"utf-8\">\r\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=",
+   "text": " Izvješće o stanju na cestama Prohodnost cesta Događaji na cestama Stanje na autocestama Ceste zatvorene zbog radova Privremena prometna regulacija Ostali događaji Vremenski uvjeti Vremenski uvjeti Zimski uvjeti Bura Granični prijelazi Pomorski promet Željeznički promet Ograničenja za teretna vozila Prometna prognoza Granični prijelazi Granični prijelazi Savjeti vozačima Obaveza zimske opreme Vožnja po mokrim i skliskim kolnicima Vožnja zimi, po magli ili poledici Savjeti za sigurnu vožnju Savjeti MUP-a i HAK-a motociklistima Kamere A1 Zagreb-Split-Dubrovnik A10 granica BiH - čvor Ploče A11 Zagreb-Sisak A2 Zagreb-Macelj A3 Bregana-Zagreb-Lipovac A4 Goričan-Varaždin-Zagreb A5 Beli Manastir-Osijek-Svilaj A6 Bosiljevo-Rijeka A7 Rupa-Rijeka A8 Rovinj-Pazin-Učka A9 Umag-Rovinj-Pula DC8 Pelješki most i pristupne ceste Granični prijelazi Državne ceste Mjesta Mostovi Trajektne luke i pristaništa Kamere inozemstvo Slovenija Austrija Pomorski promet Pomorski promet HAK aplikacija Radari Uvjeti korištenja Prohodnost cesta Ažurirano 6.12.2026. 19:49 Autoceste A1 između čvorova Sveti Rok i Rovanjska i A6 između čvorova Delnice i Kikovica otvorene su za sve skupine vozila. Niske su temperature te je na cestama u unutrašnjosti moguća poledica. Zastoji su povremeno na dionicama cesta gdje traju radovi. Vozače upozoravamo da prilagode brzinu i način vožnje uvjetima na cestama, održavaju sigurnosni razmak između vozila te na put ne kreću bez zimske opreme. Zbog jakog vjetra na Jadranskoj magistrali (DC8) između Senja i Karlobaga i omiškoj obilaznici (DC553) zabrana je prometa za autobuse na kat, vozila s prikolicama i motocikle, a na Jadranskoj magistrali (DC8) između Karlobaga i Svete Marije Magdalene dodatno je zabrana za dostavna i vozila s natkrivenim teretnim prostorom (I. i II. skupina vozila). Zimski su uvjeti i zabrana prometa za vozila koja nemaju obaveznu zimsku opremu i teretna motorna vozila s priključnim vozilom na državnim cestama: DC1 Vrelo Koreničko i Donji Vaganac DC42 Saborsko-Poljanak i ostalim županijskim i lokalnim cestama na području Korenice i Senja DC429 Smoljanac i Prijeboj IZVANREDNI PROMETNI DOGAĐAJI: zbog prometne nesreće prekinut je promet na državnoj cesti DC50 između Svetog Roka i Gračaca. ﻿AUTOCESTE A1 Zagreb-Split-Dubrovnik do 18. prosinca zbog radova zatvorena je dionica između čvorova Bisko i Split u smjeru Zagreba. Obilazak: čvor Bisko (A1)-DC220-ŽC6260-čvor Split (A1). Iz smjera Zagreba autocestom do čvora Split vozi se nesmetano, a dalje u smjeru Dubrovnika vozila izlaze s autoceste na čvoru Split (naplata Dugopolje), polukružno se okreću na kružnom toku (DC1- ŽC6145) i vraćaju se na autocestu prolaskom kroz naplatu Dugopolje u smjeru Dubrovnika IZVANREDNI PRIJEVOZ: do 30. prosinca kratkotrajno, do 15 minuta, zaustavljat će se promet u dva termina od 23:00 sata do 04:00 sata zbog prolaska izvanrednog prijevoza: prilikom uključivanja u zoni čvora Vodice (prolazak dvosmjernim krakom čvora te uključivanje na glavnu trasu autoceste A1) i prilikom isključenja izvanrednog prijevoza u zoni čvora Zadar istok (isključivanje s glavne trase autoceste A1 te prolazak dvosmjernim krakom čvora). A3 Bregana-Lipovac do 17. prosinca između čvorova Zagreb zapad i čvora Samobor (od 9. km do 5. km) u smjeru Bregane vozi se jednim trakom uz ograničenje brzine do 31. prosinca zbog prometnog rasterećenja privoza čvoru Zagreb zapad (Jankomir) iz smjera Lipovca (A3) u smjeru Grada Zagreba, iz smjera Bregane (A3) i Maclja (A2) u smjeru Zagreba (most Sava - Jankomir), prometuje se jednim prometnim trakom uz privremeno regulaciju prometa IZVANREDNI PRIJEVOZ: do 20. prosinca od 23:30 do 04:00 u jednom noćnom terminu u maksimalnom trajanju od 15 minuta zaustavljat će se promet u zoni čvora Zagreb zapad iz smjera Lipovca (A3) te iz smjera autoceste A2 (Maclja) u smjeru Grada Zagreba A4 Goričan-Zagreb do 18. prosinca zbog radova između čvorova Sesvete i Sveta Helena u smjeru Goričana od 90. km do 89. km, do 13:00 sati vozi se samo pretjecajnim trakom, a nakon 13:00 sati zbog očekivanog povećanja prometa, ponovno se prometuje po dva prometna traka A5 Osijek-Sredanci IZVANREDNI PRIJEVOZ: do 20. prosinca između 22:00 i 04:00 sata u jednom noćnom terminu do 15 minuta prekidat će se promet na maksimalno 15 minuta iz smjera Svilaja u smjeru Osijeka, zbog prolaska izvanrednog prijevoza A6 Rijeka-Zagreb IZVANREDNI PRIJEVOZ: do 24. prosinca između 00:00 i 04:00 sata doći će do privremenog, kratkotrajnog zaustavljanja prometa, u maksimalnom trajanju do petnaest minuta po zaustavljanju, od čvora Kikovica do ČCNP Kikovica i od ČCNP Kikovica do čvora Oštrovica (NP Oštrovica), zbog prolaska izvanrednog prijevoza do 31. prosinca od 00:00 do 04:00 sata u tri noćna termina doći će do privremenog, kratkotrajnog zaustavljanja prometa, u maksimalnom trajanju do petnaest minuta po zaustavljanju prilikom prolaska izvanrednog prijevoza kroz zonu radova na dionici autoceste A6 između čvora Oštrovica i čvora Kikovica (kolnikom u smjeru Zagreba) i prilikom obavljanja prijevoza suprotnim (desnim) kolnikom autoceste na dionici od ČCNP Rijeka do čvora Kikovica (ulaz/izlaz na državnu cestu D3) A7 Rupa-Rijeka-Šmrika do 23. prosinca zbog radova između čvorova Rijeka zapad i Učka, od 18.+100 do 16.+800 km, u smjeru Rupe/Istre/Opatije vozi se jednim trakom - zbog prometnog opterećenja na prilazu zoni radova očekuje se vožnja u koloni, uz kraće zastoje do 11. lipnja 2027. zbog radova na rekonstrukciji raskrižja državne ceste DC8 s državnom cestom DC66 (Kuk) na području čvora Matulji – Opatija, na spoju autoceste A8 i državne ceste DC8, u oba smjera vozi se suženim kolnikom uz privremenu regulaciju prometa IZVANREDNI PRIJEVOZ: do 27. studenog od 23:00 do 04:00 na makismalno 15 minuta zaustavljat će se promet u zoni čvora Rijeka istok u smjeru državne ceste DC404 A8/A9 Istarski ipsilon u tijeku su radovi na izgradnji punog profila autoceste A8 – vozi se dvosmjerno suženim kolnikom i pomoćnim trakama u zoni radova izgradnje punog profila autoceste na dionici tunel Učka-čvor Matulji na snazi je posebna regulacija uz moguće povremene prekide prometa zbog izgradnje punog profila autoceste, odnosno radova na dupliciranju vijadukta Limska Draga, ograničava se prolaz izvanrednih prijevoza širine veće od 3,00 m u oba smjera do 12. prosinca zbog rekonstrukcije i dogradnje čvora Matulji na autocesti A8, privremeno je zatvoren za sav promet krak 3 (silazak) i krak 4 (ulazak) na čvoru Matulji. Za vrijeme izvođenja radova i preusmjeravanja prometa na obilazne pravce moguće su kolone vozila na izlaznim čvorovima i obilaznim pravcima. Obilazak: iz smjera Istre (Pula/Pazin) za smjer Matulji/Opatija: prolazak kroz čvor Matulji (A8) – čvor Učka (A7) – čvor Trinajstići (A7) – L58108 – D8 – dalje za željeni cilj, iz smjera Matulji/Opatija za smjer Istre (Pula/Pazin):- D8 – L58108 – čvor Trinajstići (A7) – čvor Učka (A7) – prolazak kroz čvor Matulji (A8) – dalje za željeni cilj, iz smjera Ljubljane (SLO) i Trsta (I) za smjer Matulji/Opatija: izlaz na čvoru Trinajstići (A7) – DC8 – LC58108 – dalje za željeni cilj iz smjera Matulji/Opatija za smjer Ljubljane (SLO) i Trsta (I): DC8 – LC58108 – čvor Trinajstići (A7) – dalje za željeni cilj iz smjera Rijeke i Zagreba za smjer Matulji/Opatija: čvor Trinajstići (A7) - LC58108 - DC8 – dalje za željeni cilj iz smjera Matulji/Opatija za smjer Rijeke i Zagreba: DC8 – LC58108 – čvor Trinajstići (A7) – čvor Učka (A7) - dalje za željeni cilj DRŽAVNE CESTE DC1 Macelj-Zagreb-Karlovac-Gračac-Knin-Sinj i brza cesta Solin-Klis do 31. prosinca zbog izvanrednog održavanja ceste (i cestovnih objekata) kod trgovačkog centra u Zaprešiću vozi se uz privremenu regulaciju prometa, jednim suženim prometnim trakom DC5 Bjelanovac (g.ž. PS) - Gređani (A3) - GP Stara Gradiška (granica RH/BiH) zbog oštećenja mosta zabrana je prometa za teretna vozila čija ukupna masa prelazi masu preko 20t na državnoj cesti DC5 GP Stara Gradiška Jadranska magistrala (DC8) na pojednim dionicama zbog radova se vozi uz privremenu regulaciju prometa, a u vrijeme povećane gustoće prometa moguće su kolone i zastoji DC14 Zabok-Zlatar Bistrica do 31. siječnja 2027. zbog lošeg stanja kolnika i mosta na državnoj cesti DC14, čvor Poznanovec, zabrana je prometa za sva vozila između mjesta Poznanovec i Dubovec DC24 Možđenec (DC22) - Rakovec - Varaždinske Toplice (DC526/ŽC22) do 31. prosinca zabrana je prometa za teretna motorna vozila najveće dopuštene mase iznad 7,5 tona na dionici Rakovec-Varaždinske Toplice. Obilazak: A4 čvor Varaždinske Toplice-čvor Novi Marof i obratno DC29 Novi Golubovec-Laz Bistrički-Soblinec do 25. prosinca zatvorena je dionica između mjesta Prepuštovec i Gajec DC34 Donji Miholjac-Valpovo do 20. prosinca zatvorena je cesta zbog rekonstrukcije mosta u naselju Črnkovci. Teretni promet preusmjerava se preko državnih cesta DC34 - DC53 (Našice) - DC515 (obilaznica Našica) - DC2 - DC34, a promet osobnih vozila s državne ceste DC34 na državnu cestu DC53 pa u naselju Miholjački Poreč preko žup"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.hzpp.hr/hr/informacije?type=info",
+   "status": 200,
+   "title": "HŽ Putnički prijevoz - Informacije",
+   "text": "STANJE U PROMETU\nVOZNI RED\nKONTAKT\nsearch\nHR\nEN\nmenu\nStanje u prometu\nRadovi na pruzi\nStanje u prometu\nZadnja izmjena: 06.12.2026 u 13:03\n\nDnevne obavijesti za 6. prosinca 2026.  \n\nOd 26. studenoga do 11. prosinca 2026. od ponedjeljka do petka, izuzev blagdana, uvodi se vlak 18250 Sesvete 7.05 – Zagreb GK 7.22.\n\nOd 4. do 11. prosinca 2026. vlak 770 Koprivnica 5.58 – Zagreb GK 7.19 neće se zaustavljati u kolodvoru Sesvete.\n\n \n\nZbog tehničkih poteškoća putnici vlaka bit će prevezeni autobusom:\n\n1753 Nova Kapela-Batrina 16.18 - Požega 17.07 \n1750 Požega 18.49 - Nova Kapela-Batrina 19.44\n\n \n\nDana 7. prosinca, zbog tehničkih poteškoća, putnici vlaka bit će prevezeni autobusom:\n\n793 Varaždin 5.04 - Koprivnica 5.49\n3604 Koprivnica 6.38 - Varaždin 7.33\n\n \n\nObavijest o zamjenskom prijevozu autobusom\n\nizmeđu kolodvora Koprivnica i Varaždin umjesto vlaka 3604 od ponedjeljka do petka, osim blagdana. Ovdje možete preuzeti vozni red i mjesta zaustavljanja autobusa.\nizmeđu kolodvora Pleternica i Čaglin umjesto vlakova 6703 i 6702 od ponedjeljka do petka, osim blagdana. Ovdje možete preuzeti vozni red i mjesta zaustavljanja autobusa.\nizmeđu kolodvora Križevci i Sveti Ivan Žabno umjesto vlakova 2381, 2383 i 2385 od ponedjeljka do petka, osim blagdana. Ovdje možete preuzeti vozni red i mjesta zaustavljanja autobusa.\numjesto vlaka 2251 Križevci 5.15 – Koprivnica 5.51 od ponedjeljka do petka, osim blagdana. Ovdje možete preuzeti vozni red i mjesta zaustavljanja autobusa. \n\n \n\nMeđunarodni promet\n\nZbog radova dolazi do izmjena u voznom redu međunarodnih vlakova. Više informacija potražite na linku Izmjene u međunarodnom voznom redu. \n\nInformacije možete dobiti od 5.00 do 23.00 sata na call 060 333 444  (0,23 EUR/min (cijena 10.9.2026. 0,23 EUR/min), a iz mobilne 0,39 EUR/min (cijena 10.9.2026. 0,39 EUR/min) - HT d.d.) i call01 4724 026 ili mail informacije@hzpp.hr.\n\nHŽ Putnički prijevoz društvo s ograničenom odgovornošću za prijevoz putnika\n\nHŽPP\nO nama\nZapošljavanje\nPlanovi i izvještaji\nJavna nabava\nIz tvrtke\nEU projekti\nTrain'n'Green\nVijesti\nZakup i ostale usluge\nOstalo\nOglašavanje\nNajčešća pitanja\nPristup informacijama\nPravila privatnosti\n© 2026 HŽ Putnički prijevoz\nHŽPP koristi kolačiće kako bi se osiguralo bolje korisničko iskustvo i funkcionalnost stranica. Više informacija o kolačićima možete potražiti ovdje.\nNužni kolačići\nMarketinški kolačići\nStatistički kolačići\nPrihvati odabrano\nPrihvati sve",
+   "links": [
+    [
+     "STANJE U PROMETU",
+     "https://www.hzpp.hr/hr/informacije?type=info"
+    ],
+    [
+     "HR",
+     "https://www.hzpp.hr/hr/informacije?type=info"
+    ],
+    [
+     "EN",
+     "https://www.hzpp.hr/en/information?type=info"
+    ],
+    [
+     "Stanje u prometu",
+     "https://www.hzpp.hr/hr/informacije?type=info"
+    ],
+    [
+     "Na izlet vlakom",
+     "https://www.hzpp.hr/hr/na-izlet-vlakom"
+    ],
+    [
+     "U vlaku",
+     "https://www.hzpp.hr/hr/u-vlaku"
+    ],
+    [
+     "Vlakom po Europi",
+     "https://www.hzpp.hr/hr/medunarodni-2/vlakom-po-europi"
+    ],
+    [
+     "Stanje u prometu",
+     "https://www.hzpp.hr/hr/informacije?type=info"
+    ],
+    [
+     "informacije@hzpp.hr.",
+     "mailto:informacije@hzpp.hr"
+    ],
+    [
+     "popis vlakova",
+     "https://www.hzpp.hr/api/v1/repository/download/a344d82b-6cca-4a8a-9d77-d3c1de95f678"
+    ],
+    [
+     "popis vlakova",
+     "https://www.hzpp.hr/api/v1/repository/download/a34b5550-3753-40f6-8a1a-22f33d33ca7c"
+    ],
+    [
+     "popis vlakova",
+     "https://www.hzpp.hr/api/v1/repository/download/a3610760-53d1-433c-b307-ee535de8972f"
+    ],
+    [
+     "popis vlakova",
+     "https://www.hzpp.hr/api/v1/repository/download/a36176fe-fa21-43b3-b4df-c68dd85ee6d9"
+    ],
+    [
+     "popis vlakova",
+     "https://www.hzpp.hr/api/v1/repository/download/a3617700-4fa5-4f50-841e-929eca306d23"
+    ],
+    [
+     "popis vlakova",
+     "https://www.hzpp.hr/api/v1/repository/download/a3617a50-2e4e-433d-9446-943a5363b598"
+    ],
+    [
+     "popis vlakova",
+     "https://www.hzpp.hr/api/v1/repository/download/a34ce01f-0476-4a0a-b2ed-840bd354c6cd"
+    ],
+    [
+     "popis vlakova",
+     "https://www.hzpp.hr/api/v1/repository/download/a35d7405-43b1-45c9-9b9d-ca3a35f610eb"
+    ],
+    [
+     "popis vlakova",
+     "https://www.hzpp.hr/api/v1/repository/download/a3129a44-59bf-4033-b9c4-bdb47ecdcd6b"
+    ],
+    [
+     "popis vlakova",
+     "https://www.hzpp.hr/api/v1/repository/download/a35cf5ef-6367-4f53-938f-f9afb55411b7"
+    ],
+    [
+     "popis vlakova",
+     "https://www.hzpp.hr/api/v1/repository/download/a35cf5ee-dc92-4930-8343-517222ca4be6"
+    ],
+    [
+     "popis vlakova",
+     "https://www.hzpp.hr/api/v1/repository/download/a35cf5ef-ba28-494d-aca3-997f46dbc5db"
+    ],
+    [
+     "popis vlakova",
+     "https://www.hzpp.hr/api/v1/repository/download/19cdc6e3-ea68-41d2-aa2f-5b04a2710e68"
+    ],
+    [
+     "popis vlakova",
+     "https://www.hzpp.hr/api/v1/repository/download/a33302f4-900a-45c2-b0e8-a61db6164309"
+    ],
+    [
+     "popis vlakova",
+     "https://www.hzpp.hr/api/v1/repository/download/a35b6611-0b4d-4a77-afad-277387ad3967"
+    ],
+    [
+     "popis vlakova",
+     "https://www.hzpp.hr/api/v1/repository/download/a3453011-ad0f-4646-a355-5a24cbcdeb04"
+    ],
+    [
+     "popis vlakova",
+     "https://www.hzpp.hr/api/v1/repository/download/a35b6f0f-cdc8-4852-baf4-13f672e3d016"
+    ],
+    [
+     "Pristup informacijama",
+     "https://www.hzpp.hr/hr/pravo-na-pristup-informacijama"
+    ]
+   ]
+  },
+  {
+   "url": "https://www.hzpp.hr/hr",
+   "status": 200,
+   "title": "HŽ Putnički prijevoz - Naslovna",
+   "text": "STANJE U PROMETU\nVOZNI RED\nKONTAKT\nsearch\nHR\nEN\nmenu\nU jednom smjeru\nPovratno\nsync_alt\ncalendar_month\ncalendar_month\n1\nexpand_more\nPretraži\nHumanitarne vožnje\n\nU Zagrebu, Splitu i Varaždinu\n\nAdvent u Zagrebu\n\nPutujte vlakom i iskoristite popuste\n\nTin-express kreće na putovanje 28. studenoga!\n\nKarte su u prodaji!\n\nBesplatna putovanja\n\nNa području Hrvatske\n\nHNK u Zagrebu\n\nNa temelju poslovne suradnje HŽ Putničkog prijevoza i Hrvatskoga narodnog kazališta u Zagrebu putnicima posjetiteljima Hrvatskog narodnog kazališta u Zagrebu omogućuje se kupnja povratnih karata za vlak uz 40 % popusta. Posjetitelji koji pri kupnji ulaznice za kazalište pokažu kartu HŽ Putničkog prijevoza ostvarit će 15 % popusta cijenu ulaznice.\n\nViše\n\nHŽ Putnički prijevoz društvo s ograničenom odgovornošću za prijevoz putnika\n\nHŽPP\nO nama\nZapošljavanje\nPlanovi i izvještaji\nJavna nabava\nIz tvrtke\nEU projekti\nTrain'n'Green\nVijesti\nZakup i ostale usluge\nOstalo\nOglašavanje\nNajčešća pitanja\nPristup informacijama\nPravila privatnosti\n© 2026 HŽ Putnički prijevoz\nHŽPP koristi kolačiće kako bi se osiguralo bolje korisničko iskustvo i funkcionalnost stranica. Više informacija o kolačićima možete potražiti ovdje.\nNužni kolačići\nMarketinški kolačići\nStatistički kolačići\nPrihvati odabrano\nPrihvati sve",
+   "links": [
+    [
+     "STANJE U PROMETU",
+     "https://www.hzpp.hr/hr/informacije?type=info"
+    ],
+    [
+     "Stanje u prometu",
+     "https://www.hzpp.hr/hr/informacije?type=info"
+    ],
+    [
+     "Na izlet vlakom",
+     "https://www.hzpp.hr/hr/na-izlet-vlakom"
+    ],
+    [
+     "U vlaku",
+     "https://www.hzpp.hr/hr/u-vlaku"
+    ],
+    [
+     "Vlakom po Europi",
+     "https://www.hzpp.hr/hr/medunarodni-2/vlakom-po-europi"
+    ],
+    [
+     "Stanje u prometu",
+     "https://www.hzpp.hr/hr/informacije?type=info"
+    ],
+    [
+     "Više",
+     "https://www.hzpp.hr/hr/zadovoljstvo-uslugom-nocnih-prigradskih-vlakova"
+    ],
+    [
+     "Više",
+     "https://www.hzpp.hr/hr/u-vlaku/beskontaktno-placanje-u-vlaku"
+    ],
+    [
+     "Ankete",
+     "https://www.hzpp.hr/hr/zadovoljstvo-uslugama-zeljeznickog-prijevoza-i-vidljivosti-oglasavanja-u-vlakovima"
+    ],
+    [
+     "Više",
+     "https://www.hzpp.hr/hr/medunarodni-2/vlakom-po-europi"
+    ],
+    [
+     "Pristup informacijama",
+     "https://www.hzpp.hr/hr/pravo-na-pristup-informacijama"
+    ]
+   ]
+  },
+  {
+   "url": "https://www.hzpp.hr/stanje-u-prometu",
+   "status": 404,
+   "title": "HŽ Putnički prijevoz - 404",
+   "text": "STANJE U PROMETU\nVOZNI RED\nKONTAKT\nsearch\nHR\nEN\nmenu\nNažalost, stranica nije pronađena\nKliknite na gumb za povratak na početnu stranicu.\nPočetna\n\nHŽ Putnički prijevoz društvo s ograničenom odgovornošću za prijevoz putnika\n\nHŽPP\nO nama\nZapošljavanje\nPlanovi i izvještaji\nJavna nabava\nIz tvrtke\nEU projekti\nTrain'n'Green\nVijesti\nZakup i ostale usluge\nOstalo\nOglašavanje\nNajčešća pitanja\nPristup informacijama\nPravila privatnosti\n© 2026 HŽ Putnički prijevoz\nHŽPP koristi kolačiće kako bi se osiguralo bolje korisničko iskustvo i funkcionalnost stranica. Više informacija o kolačićima možete potražiti ovdje.\nNužni kolačići\nMarketinški kolačići\nStatistički kolačići\nPrihvati odabrano\nPrihvati sve",
+   "links": [
+    [
+     "STANJE U PROMETU",
+     "https://www.hzpp.hr/hr/informacije?type=info"
+    ],
+    [
+     "Stanje u prometu",
+     "https://www.hzpp.hr/hr/informacije?type=info"
+    ],
+    [
+     "Na izlet vlakom",
+     "https://www.hzpp.hr/hr/na-izlet-vlakom"
+    ],
+    [
+     "U vlaku",
+     "https://www.hzpp.hr/hr/u-vlaku"
+    ],
+    [
+     "Vlakom po Europi",
+     "https://www.hzpp.hr/hr/medunarodni-2/vlakom-po-europi"
+    ],
+    [
+     "Stanje u prometu",
+     "https://www.hzpp.hr/hr/informacije?type=info"
+    ],
+    [
+     "Pristup informacijama",
+     "https://www.hzpp.hr/hr/pravo-na-pristup-informacijama"
+    ]
+   ]
+  },
+  {
+   "url": "https://www.hzpp.hr/hr/stanje-u-prometu",
+   "status": 404,
+   "title": "HŽ Putnički prijevoz - 404",
+   "text": "STANJE U PROMETU\nVOZNI RED\nKONTAKT\nsearch\nHR\nEN\nmenu\nNažalost, stranica nije pronađena\nKliknite na gumb za povratak na početnu stranicu.\nPočetna\n\nHŽ Putnički prijevoz društvo s ograničenom odgovornošću za prijevoz putnika\n\nHŽPP\nO nama\nZapošljavanje\nPlanovi i izvještaji\nJavna nabava\nIz tvrtke\nEU projekti\nTrain'n'Green\nVijesti\nZakup i ostale usluge\nOstalo\nOglašavanje\nNajčešća pitanja\nPristup informacijama\nPravila privatnosti\n© 2026 HŽ Putnički prijevoz\nHŽPP koristi kolačiće kako bi se osiguralo bolje korisničko iskustvo i funkcionalnost stranica. Više informacija o kolačićima možete potražiti ovdje.\nNužni kolačići\nMarketinški kolačići\nStatistički kolačići\nPrihvati odabrano\nPrihvati sve",
+   "links": [
+    [
+     "STANJE U PROMETU",
+     "https://www.hzpp.hr/hr/informacije?type=info"
+    ],
+    [
+     "Stanje u prometu",
+     "https://www.hzpp.hr/hr/informacije?type=info"
+    ],
+    [
+     "Na izlet vlakom",
+     "https://www.hzpp.hr/hr/na-izlet-vlakom"
+    ],
+    [
+     "U vlaku",
+     "https://www.hzpp.hr/hr/u-vlaku"
+    ],
+    [
+     "Vlakom po Europi",
+     "https://www.hzpp.hr/hr/medunarodni-2/vlakom-po-europi"
+    ],
+    [
+     "Stanje u prometu",
+     "https://www.hzpp.hr/hr/informacije?type=info"
+    ],
+    [
+     "Pristup informacijama",
+     "https://www.hzpp.hr/hr/pravo-na-pristup-informacijama"
+    ]
+   ]
+  },
+  {
+   "url": "https://www.hzinfra.hr/",
+   "status": 200,
+   "title": "HŽ Infrastruktura",
+   "text": "Skip to content\nOpen toolbar\n\nAlati za pristupačnost\n\nPovećaj tekst\nSmanji tekst\nNegativni kontrast\nPodcrtaj poveznice\nČitljiviji font\n Reset\n \nNASLOVNA\n \nO NAMA\n \nZAPOŠLJAVANJE\n \nKORISNIČKI CENTAR\n \nPOSTUPCI NABAVE\n \nODNOSI S JAVNOŠĆU\n \nVOZNI RED\nMODERNIZACIJA EU SREDSTVIMA\nviše\n\t\nUPRAVLJANJE PROMETOM\nviše\n\t\n12345\nKonačna lista kandidata za dodjelu stipendije HŽ Infrastrukture d.o.o. za školsku godinu 2026./2027.\nAKTUALNO\nPočeli radovi na dionici Hum-Lug – Gornja Stubica\n\nOtvoreno je još jedno željezničko gradilište, i to u Hrvatskome zagorju, na dionici Hum-Lug – Gornja Stubica. Riječ je o obnovi 11 km pruge, vrijednoj 13 mil. eura.\n\nHrvatsko-austrijski gospodarski forum „Railway 2027 – 2030“\n\nU zagrebačkome hotelu Academia održan je hrvatsko-austrijski gospodarski forum „Aktualni projekti, inovativne tehnologije i budućnost željeznice“.\n\nJavni poziv za podnošenje ponuda za zakup nekretnina N-82\n\nHŽ Infrastruktura d.o.o. objavljuje 25. studenog 2026. Javni poziv za podnošenje ponuda za zakup nekretnina broj: N-82. Rok za dostavu ponuda je 9. prosinca 2026.\n\nOstale vijesti\n\nRADOVI NA MREŽI\nKLOŠTAR – KOPRIVNICA\n\nposebna regulacija prometa\n\nPRUGA ZAGREB GK – RIJEKA\n\nposebna regulacija prometa\n\nKRIŽEVCI – KOPRIVNICA\n\nposebna regulacija prometa\n\nNOVSKA – SUNJA\n\nposebna regulacija prometa\n\nVARAŽDIN – KOPRIVNICA\n\nposebna regulacija prometa\n\nDONJI KRALJEVEC – KOTORIBA\n\nposebna regulacija prometa\n\nVARAŽDIN – GOLUBOVEC\n\nposebna regulacija prometa\n\nVINKOVCI – OSIJEK\n\nposebna regulacija prometa\n\nBANOVA JARUGA – VIROVITICA\n\nposebna regulacija prometa\n\nSPLIT – DUJMOVAČA\n\nposebna regulacija prometa\n\nKARLOVAC – KAMANJE – DG\n\nposebna regulacija prometa\n\nBUZET – LUPOGLAV – PAZIN\n\nposebna regulacija prometa\n\nGARČIN – SLAVONSKI BROD\n\nposebna regulacija prometa\n\nPIVKA – ILIRSKA BISTRICA\n\nposebna regulacija prometa\n\nĐURĐENOVAC – ZDENCI-ORAHOVICA\n\nposebna regulacija prometa\n\nDUGO SELO – VRBOVEC\n\nposebna regulacija prometa\n\nZABOK – GORNJA STUBICA\n\nposebna regulacija prometa\n\nHŽ MREŽA\nHŽ Infrastruktura upravlja prugama u duljini od 2617 km, s 550 kolodvora i stajališta, 1429 željezničko-cestovnih prijelaza, 113 tunela i 552 mosta. Odgovorna je za organiziranje i reguliranje prometa, obnovu i održavanje te građenje željezničke infrastrukture.\nNAŠI EU PROJEKTI\nHŽ Infrastruktura nositelj je najvećih infrastrukturnih projekata u RH i najveći korisnik bespovratnih sredstava Europske unije u prometnom sektoru, a krajnji joj je cilj revitalizacija cijele željezničke mreže u skladu s europskim standardima.\nSVJETSKA BANKA I EBRD\nHŽ Infrastruktura trenutno ima dva međunarodna zajma: zajam Svjetske banke za Projekt održivih Hrvatskih željeznica u Europi, namijenjen poboljšanju javnog željezničkog sektora te Europske banke za obnovu i razvoj za Projekt modernizacije HŽ Infrastrukture.\nIZDVOJENO\nProjekt Dugo Selo - Križevci\n\n \n\nRadovi na projektu Rekonstrukcije postojećeg i izgradnji drugog kolosijeka na 38,2 kilometra dugoj dionici Dugo Selo – Križevci pri samom su kraju, što znači da će taj, jedan od najvećih i najvažnijih željezničkih infrastrukturnih projekata u Hrvatskoj, ukupne vrijednosti oko 200 milijuna eura, uskoro biti i okončan.\nSvi građevinski radovi u sklopu projekta duž dionice su završeni kao i većina radova u kolodvoru Dugo Selo gdje je u tijeku još uređenje okoliša oko kolodvorske zgrade. Tijekom prosinca 2026. i siječnja 2027. predviđena je provedba tehničkih pregleda nakon čega slijedi ishođenje uporabnih dozvola.\n\nProjekt Križevci - Koprivnica - DG\n\n„Rekonstrukcija postojećeg i izgradnja drugog kolosijeka na dionici Križevci – Koprivnica – državna granica“ projekt je vrijedan 435,9 milijuna eura, čiji se prihvatljivi troškovi sufinanciraju iz Instrumenta za povezivanje Europe (CEF), a koji je uvršten na listu strateških projekata Republike Hrvatske. Važnost je projekta iznimna jer njime HŽ Infrastruktura nastavlja s modernizacijom koridora RH2 od luke Rijeka preko Zagreba do državne granice s Republikom Mađarskom, odnosno s modernizacijom hrvatskoga dijela Mediteranskoga koridora, a samim time i jedinstvene Transeuropske prometne mreže. Projekt obuhvaća radove na rekonstrukciji postojećega kolosijeka te izgradnji drugoga kolosijeka od Križevaca do mađarske granice. Obnovit će se i modernizirati kontaktna mreža i ostala elektroenergetska postrojenja te signalno-sigurnosni i telekomunikacijski uređaji. Time će se omogućiti postizanje brzine vlakova do 160 km/h, s ograničenjem do 150 km/h u Lepavini i 100 km/h u Koprivnici jer je riječ o gradskim područjima sa specifičnim ograničenjima.\n\nO NAMA\nPoslovne informacije\nJavna nabava\nOdržavanje i modernizacija\nPristup infrastrukturi\nUpravljanje prometom\nNekretnine\nDRUŠTVENA ODGOVORNOST\nEkološke prednosti željeznice\nUpravljanje bukom\nSigurno preko pruge\nOpasnost od strujnog udara\nStvaraj, ne uništavaj\nHrvatski željeznički muzej\nKnjižnica HŽ Infrastrukture\nYouTube  \nLinkedIn \nENG \nArhiva vijesti\nUvjeti korištenja\nZaštita osobnih podataka\nIzjava o pristupačnosti\nHŽ Infrastuktura",
+   "links": [
+    [
+     "",
+     "https://www.hzinfra.hr/naslovna/upravljanje-prometom/"
+    ],
+    [
+     "",
+     "https://www.hzinfra.hr/pravila-pruzanja-pomoci-osobama-s-invaliditetom-i-osobama-sa-smanjenom-pokretljivoscu-kod-putovanja-vlakom/"
+    ],
+    [
+     "",
+     "https://www.hzinfra.hr/naslovna/o-nama/poslovne-informacije/"
+    ],
+    [
+     "",
+     "https://www.hzinfra.hr/informacije-o-trosenju-sredstava/"
+    ],
+    [
+     "",
+     "https://www.hzinfra.hr/naslovna/odnosi-s-javnoscu/pristup-informacijama/"
+    ],
+    [
+     "",
+     "http://www.hzpp.hr/stanje-u-prometu-2?p=467"
+    ],
+    [
+     "Upravljanje prometom",
+     "https://www.hzinfra.hr/naslovna/upravljanje-prometom/"
+    ],
+    [
+     "Pristupačnost",
+     "https://www.hzinfra.hr/pravila-pruzanja-pomoci-osobama-s-invaliditetom-i-osobama-sa-smanjenom-pokretljivoscu-kod-putovanja-vlakom/"
+    ],
+    [
+     "Poslovne informacije",
+     "https://www.hzinfra.hr/naslovna/o-nama/poslovne-informacije/"
+    ],
+    [
+     "Informacije o trošenju sredstava",
+     "https://www.hzinfra.hr/informacije-o-trosenju-sredstava/"
+    ],
+    [
+     "Pristup informacijama",
+     "https://www.hzinfra.hr/naslovna/odnosi-s-javnoscu/pristup-informacijama/"
+    ],
+    [
+     "Stanje u prometu",
+     "http://www.hzpp.hr/stanje-u-prometu-2?p=467"
+    ],
+    [
+     "UPRAVLJANJE PROMETOM",
+     "https://www.hzinfra.hr/?page_id=296"
+    ],
+    [
+     "posebna regulacija prometa",
+     "https://www.hzinfra.hr/project_category/radovi/"
+    ],
+    [
+     "posebna regulacija prometa",
+     "https://www.hzinfra.hr/project_category/radovi/"
+    ],
+    [
+     "posebna regulacija prometa",
+     "https://www.hzinfra.hr/project_category/radovi/"
+    ],
+    [
+     "posebna regulacija prometa",
+     "https://www.hzinfra.hr/project_category/radovi/"
+    ],
+    [
+     "posebna regulacija prometa",
+     "https://www.hzinfra.hr/project_category/radovi/"
+    ],
+    [
+     "posebna regulacija prometa",
+     "https://www.hzinfra.hr/project_category/radovi/"
+    ],
+    [
+     "posebna regulacija prometa",
+     "https://www.hzinfra.hr/project_category/radovi/"
+    ],
+    [
+     "posebna regulacija prometa",
+     "https://www.hzinfra.hr/project_category/radovi/"
+    ],
+    [
+     "posebna regulacija prometa",
+     "https://www.hzinfra.hr/project_category/radovi/"
+    ],
+    [
+     "posebna regulacija prometa",
+     "https://www.hzinfra.hr/project_category/radovi/"
+    ],
+    [
+     "posebna regulacija prometa",
+     "https://www.hzinfra.hr/project_category/radovi/"
+    ],
+    [
+     "posebna regulacija prometa",
+     "https://www.hzinfra.hr/project_category/radovi/"
+    ],
+    [
+     "posebna regulacija prometa",
+     "https://www.hzinfra.hr/project_category/radovi/"
+    ],
+    [
+     "posebna regulacija prometa",
+     "https://www.hzinfra.hr/project_category/radovi/"
+    ],
+    [
+     "posebna regulacija prometa",
+     "https://www.hzinfra.hr/project_category/radovi/"
+    ],
+    [
+     "posebna regulacija prometa",
+     "https://www.hzinfra.hr/project_category/radovi/"
+    ],
+    [
+     "posebna regulacija prometa",
+     "https://www.hzinfra.hr/project_category/radovi/"
+    ],
+    [
+     "Poslovne informacije",
+     "https://www.hzinfra.hr/?page_id=175"
+    ],
+    [
+     "Upravljanje prometom",
+     "https://www.hzinfra.hr/?page_id=296"
+    ]
+   ]
+  },
+  {
+   "url": "https://www.hzinfra.hr/promet/",
+   "status": 200,
+   "title": "Prometna budućnost RH – što nam donose TEN-T koridori | HŽ Infrastruktura",
+   "text": "Skip to content\nOpen toolbar\n\nAlati za pristupačnost\n\nPovećaj tekst\nSmanji tekst\nNegativni kontrast\nPodcrtaj poveznice\nČitljiviji font\n Reset\n \nNASLOVNA\n \nO NAMA\n \nZAPOŠLJAVANJE\n \nKORISNIČKI CENTAR\n \nPOSTUPCI NABAVE\n \nODNOSI S JAVNOŠĆU\n \nVOZNI RED\nPrometna budućnost RH – što nam donose TEN-T koridori\n\nU organizaciji Hrvatske gospodarske komore 3. studenog 2023. u Rijeci je održana konferencija “Prometna budućnost RH – što nam donose TEN-T koridori”. Na konferenciji se govorilo o izmjenama TEN-T uredbe s obzirom na to da su u travnju 2023. prihvaćeni amandmani s ciljem da se RH nalazi na četiri europska koridora, čime bi Hrvatska postala logistički centar za središnju i jugoistočnu Europu u uvozu i izvozu roba.\n\n Na konferenciji se govorilo o izmjenama Transeuropske prometne mreže (TEN-T mreže). Republika Hrvatska trenutačno se nalazi na dva koridora, dok bi novim usvojenim amandmanima trebala biti na četiri: Baltičko more – Jadransko more, Mediteranski koridor, Rajna – Dunav i Zapadni Balkan – istočno Sredozemlje.\n\nCilj tih izmjena bio je osigurati bolju ulogu hrvatskih luka i infrastrukturnu povezanost unutar Hrvatske kao i prekograničnu povezanost. Kako bi se osigurao gospodarski napredak, podigla atraktivnost kao i konkurentnost države u logističkom smislu, potrebno je, osim u infrastrukturni razvoj, uložiti napore i u razvoj kompletnih prometnih pravaca te pratećih tehnoloških procesa.\n\nPrijedlozi amandmana Hrvatske prema Europskoj uniji, usvojeni 13. travnja 2023., uključuju produženje koridora Baltičko more – Jadransko more od Zagreba do luke Rijeka, izgradnju nove željezničke dionice Zagreb – Maribor – Graz, izgradnju željezničke poveznice Pula – Buzet – Divača – Trst, priključenje luke Ploče na koridor Zapadni Balkan te proširenje Mediteranskog koridora od Rijeke do Splita, čime se postiže oživljavanje ličke pruge. Za financiranje će RH imati na raspolaganju 26 milijardi eura iz EU-ovih fondova.\n\nPotpredsjednica HGK za graditeljstvo i promet Mirjana Čagalj istaknula je da će svaki razvoj nove i modernizacija postojeće prometne infrastrukture dovesti do razvoja gospodarstva:\n\n– HGK se putem Udruženja luka i brodara aktivno uključila u problematiku TEN-T mreže. Kad je transport tereta pouzdan, točan i redovit na određenom pravcu, uz taj pravac otvaraju se velike mogućnosti za sve vrste industrije i usluga pa onda i za samu logistiku.\n\nU uvodnom obraćanju potpredsjednik Vlade i ministar mora, prometa i infrastrukture Oleg Butković osvrnuo se na središnju temu konferencije, izmjenu TEN-T uredbe, te izjavio da nam to otvara dodatne mogućnosti realizacije bitnih prometnih infrastrukturnih projekata danas u Hrvatskoj.\n\n– Iako mi već sada imamo ulaganja od oko tri i pol milijarde eura, ako bi se ove izmjene TEN-T koridora sljedećeg travnja usuglasile i donijela Uredba u Europskom parlamentu, to bi otvorilo dodatne mogućnosti gospodarskog razvoja za neke krajeve Hrvatske poput Istre, Dalmacije i Slavonije jer bismo time imali dodatne mogućnosti ulaganja u velike infrastrukturne projekte.\n\nU sklopu konferencije održane su i dvije panel-rasprave o TENT-koridorima te trenutačnim prilikama i izazovima koji su pred svim sudionicima u prometnom lancu. U ime HŽ Infrastrukture član Uprave Darko Barišić izrazio je zadovoljstvo time što se Hrvatska uspjela dodatno pozicionirati na TEN-T mreži Europe u odnosu na već postojeće koridore koji prolaze teritorijem RH.\n\nU svome izlaganju Barišić je istaknuo da HŽ Infrastruktura namjerava i u budućnosti ostati jedan od najvećih korisnika EU-ovih fondova u RH.\n\nS obzirom na potrebnu pripremu studijske, zatim tehničke dokumentacije i ishođenje dozvola, naposljetku izvođenje radova na projektima sufinanciranim europskim sredstvima, član Uprave HŽ Infrastrukture iznio je važnost vremena potrebnog za provođenje projekata sufinanciranih europskim sredstvima. Barišić je izrazio potrebu za nalaženjem načina ubrzavanja postupaka realizacije projekta koji nisu u nadležnosti HŽ Infrastrukture poput izdavanja lokacijskih i građevinskih dozvola, rješavanja imovinskopravnih odnosa te ostalih parametara iz sustava državne uprave koji usporavaju realizaciju određenih faza projekata.\n\n– Svjesni smo svih problema, no uhvatili smo se s njima u koštac. Upravo smo zato pokrenuli veliki investicijski ciklus u željezničku infrastrukturu te ulažemo više nego ikada u povijesti. Paralelno smo pokrenuli 27 velikih projekta obnove i modernizacije na dva koridora TEN-T mreže, od kojih se većina, njih 17, sufinancira EU-ovim novcem. Plan je da do 2035. u željezničku infrastrukturu uložimo 6,2 milijarde eura. – rekao je Barišić.\n\n– HŽ Infrastruktura trenutačno provodi strateške projekte sufinancirane iz EU-ovih fondova na postojećim koridorima predviđenim TEN-T mrežom Europe u okviru raspoloživih sredstava. Hrvatska ima povijesnu priliku obnoviti većinu svoje željezničke infrastrukture europskim novcem. Čak 85 posto sufinancira se iz EU-ovih fondova, a većina velikih infrastrukturnih projekata provodi se n",
+   "links": [
+    [
+     "Skip to content",
+     "https://www.hzinfra.hr/prometna-buducnost-rh-sto-nam-donose-ten-t-koridori/#content"
+    ],
+    [
+     "Povećaj tekst",
+     "https://www.hzinfra.hr/prometna-buducnost-rh-sto-nam-donose-ten-t-koridori/#"
+    ],
+    [
+     "Smanji tekst",
+     "https://www.hzinfra.hr/prometna-buducnost-rh-sto-nam-donose-ten-t-koridori/#"
+    ],
+    [
+     "Negativni kontrast",
+     "https://www.hzinfra.hr/prometna-buducnost-rh-sto-nam-donose-ten-t-koridori/#"
+    ],
+    [
+     "Podcrtaj poveznice",
+     "https://www.hzinfra.hr/prometna-buducnost-rh-sto-nam-donose-ten-t-koridori/#"
+    ],
+    [
+     "Čitljiviji font",
+     "https://www.hzinfra.hr/prometna-buducnost-rh-sto-nam-donose-ten-t-koridori/#"
+    ],
+    [
+     "Reset",
+     "https://www.hzinfra.hr/prometna-buducnost-rh-sto-nam-donose-ten-t-koridori/#"
+    ],
+    [
+     "",
+     "https://www.hzinfra.hr/naslovna/upravljanje-prometom/"
+    ],
+    [
+     "",
+     "https://www.hzinfra.hr/pravila-pruzanja-pomoci-osobama-s-invaliditetom-i-osobama-sa-smanjenom-pokretljivoscu-kod-putovanja-vlakom/"
+    ],
+    [
+     "",
+     "https://www.hzinfra.hr/naslovna/o-nama/poslovne-informacije/"
+    ],
+    [
+     "",
+     "https://www.hzinfra.hr/informacije-o-trosenju-sredstava/"
+    ],
+    [
+     "",
+     "https://www.hzinfra.hr/naslovna/odnosi-s-javnoscu/pristup-informacijama/"
+    ],
+    [
+     "",
+     "http://www.hzpp.hr/stanje-u-prometu-2?p=467"
+    ],
+    [
+     "Upravljanje prometom",
+     "https://www.hzinfra.hr/naslovna/upravljanje-prometom/"
+    ],
+    [
+     "Pristupačnost",
+     "https://www.hzinfra.hr/pravila-pruzanja-pomoci-osobama-s-invaliditetom-i-osobama-sa-smanjenom-pokretljivoscu-kod-putovanja-vlakom/"
+    ],
+    [
+     "Poslovne informacije",
+     "https://www.hzinfra.hr/naslovna/o-nama/poslovne-informacije/"
+    ],
+    [
+     "Informacije o trošenju sredstava",
+     "https://www.hzinfra.hr/informacije-o-trosenju-sredstava/"
+    ],
+    [
+     "Pristup informacijama",
+     "https://www.hzinfra.hr/naslovna/odnosi-s-javnoscu/pristup-informacijama/"
+    ],
+    [
+     "Stanje u prometu",
+     "http://www.hzpp.hr/stanje-u-prometu-2?p=467"
+    ],
+    [
+     "Česta pitanja",
+     "https://www.hzinfra.hr/prometna-buducnost-rh-sto-nam-donose-ten-t-koridori/?page_id=5556"
+    ],
+    [
+     "Poslovne informacije",
+     "https://www.hzinfra.hr/?page_id=175"
+    ],
+    [
+     "Upravljanje prometom",
+     "https://www.hzinfra.hr/?page_id=296"
+    ]
+   ]
+  }
+ ],
+ "requests": []
+}

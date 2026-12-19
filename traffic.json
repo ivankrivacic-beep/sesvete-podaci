@@ -1,0 +1,71 @@
+{
+ "updated": "2026-12-19T21:39:09.802688+00:00",
+ "rail": {
+  "updated": "19.12.2026 u 07:00",
+  "title": "Dnevne obavijesti za 19. prosinca 2026.",
+  "notices": [
+   {
+    "text": "Od 14 do 31. prosinca, izuzev vikenda i blagdana, zbog tehničkih poteškoća, putnici vlaka bit će prevezeni autobusom:",
+    "local": false
+   },
+   {
+    "text": "5829 Perković 13.26 – Šibenik 13.56",
+    "local": false
+   },
+   {
+    "text": "Obavijest o zamjenskom prijevozu autobusom",
+    "local": false
+   }
+  ]
+ },
+ "closures": {
+  "total": 7,
+  "nearest": [
+   {
+    "street": "Ivanjorečka cesta",
+    "why": "radovi",
+    "until": "2026-12-20T03:00:00+00:00",
+    "km": 2.5
+   },
+   {
+    "street": "Sajmišna cesta",
+    "why": "radovi",
+    "until": "2026-12-20T13:00:00+00:00",
+    "km": 8.4
+   },
+   {
+    "street": "Velika cesta",
+    "why": "radovi",
+    "until": "2027-03-29T18:00:00+00:00",
+    "km": 11.8
+   },
+   {
+    "street": "Velika cesta",
+    "why": "radovi",
+    "until": "2027-03-15T14:24:00+00:00",
+    "km": 11.8
+   },
+   {
+    "street": "Horvaćanska cesta",
+    "why": "radovi",
+    "until": "2026-12-20T07:22:00+00:00",
+    "km": 12.8
+   },
+   {
+    "street": "Bijenik",
+    "why": "radovi",
+    "until": "2026-12-20T17:00:00+00:00",
+    "km": 13.1
+   },
+   {
+    "street": "Strmečka cesta",
+    "why": "radovi",
+    "until": "2026-12-20T07:22:00+00:00",
+    "km": 20.6
+   }
+  ]
+ },
+ "errors": [
+  "roads: <urlopen error timed out>"
+ ]
+}
