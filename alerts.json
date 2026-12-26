@@ -1,0 +1,47 @@
+{
+ "updated": "2026-12-26T19:04:35.025548+00:00",
+ "feed_updated": "2026-12-26T18:35:23.092355Z",
+ "alerts": [
+  {
+   "areas": [
+    "Grad Zagreb",
+    "Zagrebačka"
+   ],
+   "event": "Yellow fog warning",
+   "level": "yellow",
+   "level_hr": "Žuto",
+   "rank": 1,
+   "type": "magla",
+   "onset": "2026-12-26T23:00:00+00:00",
+   "expires": "2026-12-27T08:59:59+00:00"
+  }
+ ],
+ "areas_seen": [
+  "Bjelovarsko-bilogorska",
+  "Brodsko-posavska",
+  "Dubrovačko-neretvanska",
+  "Grad Zagreb",
+  "Karlovačka",
+  "Koprivničko-križevačka",
+  "Krapinsko-zagorska",
+  "Kvarner i Kvarneric region",
+  "Ličko-senjska",
+  "Međimurska",
+  "Middle Dalmatia region",
+  "North Dalmatia region",
+  "Osječko-baranjska",
+  "Požeško-slavonska",
+  "Primorsko-goranska",
+  "Sisačko-moslavačka",
+  "South Dalmatia region",
+  "Splitsko-dalmatinska",
+  "Varaždinska",
+  "Velebit channel region",
+  "Virovitičko-podravska",
+  "Vukovarsko-srijemska",
+  "West Istrian coast region",
+  "Zadarska",
+  "Zagrebačka",
+  "Šibensko-kninska"
+ ]
+}

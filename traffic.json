@@ -1,0 +1,87 @@
+{
+ "updated": "2026-12-26T19:04:35.077941+00:00",
+ "rail": {
+  "updated": "26.12.2026 u 06:58",
+  "title": "Dnevne obavijesti za 26. prosinca 2026.",
+  "notices": [
+   {
+    "text": "Zbog tehničkih poteškoća na infrastrukturi na dionici Dugo Selo - Vrbovec moguća su kašnjenja vlakova.",
+    "local": true
+   },
+   {
+    "text": "Od 14 do 31. prosinca, izuzev vikenda i blagdana, zbog tehničkih poteškoća, putnici vlaka bit će prevezeni autobusom:",
+    "local": false
+   },
+   {
+    "text": "5829 Perković 13.26 – Šibenik 13.56",
+    "local": false
+   },
+   {
+    "text": "U dane 24.,28.,29.,30. i 31.12.2026. te 04.,05.,07., i 08.01.2027. putnici vlaka 5201 Sunja 15.15- Novska 16.05 bit će prevezeni zamjenskim autobusom.",
+    "local": false
+   },
+   {
+    "text": "Obavijest o zamjenskom prijevozu autobusom",
+    "local": false
+   }
+  ]
+ },
+ "roads": {
+  "updated": "26.12.2026. 20:01",
+  "summary": "",
+  "local": [
+   "A3: do 31. prosinca zbog prometnog rasterećenja privoza čvoru Zagreb zapad (Jankomir) iz smjera Lipovca (A3) u smjeru Grada Zagreba, iz smjera Bregane (A3) i Maclja (A2) u smjeru Zagreba (most Sava - Jankomir), prometuje se jednim prometnim trakom uz privremeno regulaciju prometa",
+   "DC1: do 31. prosinca zbog izvanrednog održavanja ceste kod trgovačkog centra u Zaprešiću vozi se uz privremenu regulaciju prometa, jednim suženim prometnim trakom",
+   "DC546: do 27. prosinca, od 23:00 sata do 05:00 sati, u jednom noćnom terminu, doći će do privremenog, kratkotrajnog zaustavljanja prometa (maksimalno trajanje 15 minuta) zbog prolaska izvanrednog prijevoza na autocesti A3 u zoni čvora Lučko (smjer Lipovljani), na autocesti A4 u zoni NP Sveta Helena u oba smjera, na…",
+   "DC546: do 31. prosinca, u vremenu od 23:00 sata do 05:00 sati, u jednom noćnom terminu, doći će do privremenog, kratkotrajnog zaustavljanja prometa (maksimalno trajanje 15 minuta) zbog prolaska izvanrednog prijevoza na autocesti A3 u zoni čvora Zagreb zapad (smjer Lučko), na autocesti A3 u zoni čvora Lučko (smjer…"
+  ]
+ },
+ "closures": {
+  "total": 7,
+  "nearest": [
+   {
+    "street": "Ivanjorečka cesta",
+    "why": "radovi",
+    "until": "2026-12-27T03:00:00+00:00",
+    "km": 2.5
+   },
+   {
+    "street": "Sajmišna cesta",
+    "why": "radovi",
+    "until": "2026-12-27T13:00:00+00:00",
+    "km": 8.4
+   },
+   {
+    "street": "Velika cesta",
+    "why": "radovi",
+    "until": "2027-03-29T18:00:00+00:00",
+    "km": 11.8
+   },
+   {
+    "street": "Velika cesta",
+    "why": "radovi",
+    "until": "2027-03-15T14:24:00+00:00",
+    "km": 11.8
+   },
+   {
+    "street": "Horvaćanska cesta",
+    "why": "radovi",
+    "until": "2026-12-27T07:22:00+00:00",
+    "km": 12.8
+   },
+   {
+    "street": "Bijenik",
+    "why": "radovi",
+    "until": "2026-12-27T17:00:00+00:00",
+    "km": 13.1
+   },
+   {
+    "street": "Strmečka cesta",
+    "why": "radovi",
+    "until": "2026-12-27T07:22:00+00:00",
+    "km": 20.6
+   }
+  ]
+ },
+ "errors": []
+}

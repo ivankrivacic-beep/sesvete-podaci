@@ -1,0 +1,87 @@
+{
+ "sesvete-danas": {
+  "robots": null,
+  "pages": [
+   {
+    "path": "/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "len": 114278,
+    "feeds": [],
+    "head": null,
+    "article_samples": [
+     "<a href=\"/vijesti/vinska-spijunaza-u-vugrovcu-mlada-vina-sesvetskih-vinara-obecavaju-vrhunsku-kapljicu-19574\">Vinska špijunaža u Vugrovcu: Mlada vina sesvetskih vinara obećavaju vrhunsku kapljicu</a>",
+     "<a href=\"/vijesti/tragom-gromova-na-banovini-odrzana-edukativna-hodnja-duz-crte-bojisnice-vro-oluja-19573\">Tragom „Gromova“ na Banovini: Održana edukativna hodnja duž crte bojišnice VRO „Oluja“</a>",
+     "<a href=\"/vijesti/alarm-u-sesvetama-zbog-azbesta-u-sljemenu-markota-optuzio-gradsku-vlast-za-nemar-i-neulaganje-19561\">Alarm u Sesvetama zbog azbesta u Sljemenu: Markota optužio gradsku vlast za nemar i neulaganje</a>",
+     "<a href=\"/vijesti/jankic-na-zgaristu-sljemena-dokle-ce-sesvecani-udisati-otrovni-azbest-zbog-necijeg-nemara-19559\">Jankić na zgarištu Sljemena: Dokle će Sesvećani udisati otrovni azbest zbog nečijeg nemara?</a>"
+    ]
+   },
+   {
+    "path": "/vijesti",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "len": 89616,
+    "feeds": [],
+    "head": null,
+    "article_samples": []
+   },
+   {
+    "path": "/rss",
+    "status": 200,
+    "type": "application/xml; charset=utf-8",
+    "len": 77646,
+    "feeds": [],
+    "head": "<?xml version='1.0' encoding='UTF-8' ?><rss version='2.0'><channel><title>Portal Sesvete danas RSS feed</title><link>https://www.sesvete-danas.hr</link><description>Sesvete danas su javni interetski informativni portal za informiranje čitatelja o temama s područja Sesveta, Zagreba, Hrvatske i svijeta.</description><item><title>Kraj neopravdano visokim cijenama? Biljana Borzan imenovana izvjestiteljicom EP-a za suzbijanje teritorijalnih ograničenja opskrbe</title><link>https://www.sesvete-danas.hr/hrvatska-i-svijet/vijesti-iz-svijeta/kraj-neopravdano-visokim-cijenama-biljana-borzan-imenovana-iz",
+    "article_samples": []
+   },
+   {
+    "path": "/feed",
+    "error": "HTTP Error 404: Not Found"
+   }
+  ],
+  "robots_error": "HTTP Error 404: Not Found"
+ },
+ "ns-sesvete": {
+  "robots": "User-agent: *\nDisallow: /wp-content/uploads/wc-logs/\nDisallow: /wp-content/uploads/woocommerce_transient_files/\nDisallow: /wp-content/uploads/woocommerce_uploads/\nDisallow: /*?add-to-cart=\nDisallow: /*?*add-to-cart=\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\n# START WPFORMS BLOCK\n# ---------------------------\nUser-agent: *\nDisallow: /wp-content/uploads/wpforms/\n# ---------------------------\n# END WPFORMS BLOCK\n\nSitemap: https://ns-sesvete.hr/wp-sitemap.xml\n",
+  "pages": [
+   {
+    "path": "/",
+    "status": 200,
+    "type": "text/html; charset=UTF-8",
+    "len": 593821,
+    "feeds": [
+     "<link rel=\"alternate\" type=\"application/rss+xml\" title=\"CENTAR ZA KULTURU SESVETE &raquo; Kanal\" href=\"https://ns-sesvete.hr/feed/\" />",
+     "<link rel=\"alternate\" type=\"application/rss+xml\" title=\"CENTAR ZA KULTURU SESVETE &raquo; Kanal komentara\" href=\"https://ns-sesvete.hr/comments/feed/\" />"
+    ],
+    "head": null,
+    "article_samples": [
+     "<a href=\"https://ns-sesvete.hr/programi/kazalisne-predstave/za-djecu/\" class=\"tc-menu-inner\">Kazališne predstave za djecu</a>",
+     "<a href=\"https://ns-sesvete.hr/programi/kazalisne-predstave/za-odrasle/\" class=\"tc-menu-inner\">Kazališne predstave za odrasle</a>",
+     "<a href=\"https://ns-sesvete.hr/programi/akcije-i-manifestacije/kvartura-vrata-sirom-otvorena/\" class=\"tc-menu-inner\">KVARTURA – vrata širom otvorena</a>",
+     "<a href=\"https://ns-sesvete.hr/programi/akcije-i-manifestacije/praznik-rada-u-parku-maksimir/\" class=\"tc-menu-inner\">Praznik rada u Parku Maksimir</a>",
+     "<a href=\"https://ns-sesvete.hr/programi/projekti/obiljezavanje-obljetnica-velikih-majstora-klasicne-glazbe/\" class=\"tc-menu-inner\">Obilježavanje obljetnica velikih majstora klasične glazbe</a>",
+     "<a href=\"https://ns-sesvete.hr/programi/projekti/obiljezavanje-dana-planeta-zemlja-pazi-zemlja/\" class=\"tc-menu-inner\">Obilježavanje Dana planeta Zemlja – Pazi Zemlja!</a>",
+     "<a href=\"https://ns-sesvete.hr/programi/projekti/zeleni-kljuc-ekoloski-programi/\" class=\"tc-menu-inner\">Zeleni ključ – ekološki programi</a>",
+     "<a href=\"https://ns-sesvete.hr/programi/projekti/mjuzikl-hej-i-ja-sam-tu/\" class=\"tc-menu-inner\">Mjuzikl ‘Hej, i ja sam tu!’</a>",
+     "<a href=\"https://ns-sesvete.hr/programi/suradnja/suradnja-sa-sesvetskim-skolama-i-vrticima/\" class=\"tc-menu-inner\">Suradnja sa sesvetskim školama i vrtićima</a>",
+     "<a href=\"https://ns-sesvete.hr/programi/suradnja/meduzupanijska-i-medunarodna-suradnja/\" class=\"tc-menu-inner\">Međužupanijska i međunarodna suradnja</a>",
+     "<a href=\"https://ns-sesvete.hr/programi/suradnja/programi-iz-podrucja-socijalnog-znacenja/\" class=\"tc-menu-inner\">Programi iz područja socijalnog značenja</a>",
+     "<a href=\"https://ns-sesvete.hr/radionice-i-tecajevi-za-djecu/kreativno-odrastanje-crtanje-i-slikanje-za-djecu/\" class=\"tc-menu-inner\">Crtanje i slikanje za djecu</a>"
+    ]
+   },
+   {
+    "path": "/feed",
+    "status": 200,
+    "type": "application/rss+xml; charset=UTF-8",
+    "len": 40180,
+    "feeds": [],
+    "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmlns:wfw=\"http://wellformedweb.org/CommentAPI/\"\n\txmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n\txmlns:atom=\"http://www.w3.org/2005/Atom\"\n\txmlns:sy=\"http://purl.org/rss/1.0/modules/syndication/\"\n\txmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\"\n\t>\n\n<channel>\n\t<title>CENTAR ZA KULTURU SESVETE</title>\n\t<atom:link href=\"https://ns-sesvete.hr/feed/\" rel=\"self\" type=\"application/rss+xml\" />\n\t<link>https://ns-sesvete.hr</link>\n\t<description>CZKS</description>\n\t<lastBuildDate>Mon, 23 ",
+    "article_samples": []
+   }
+  ],
+  "allowed": {
+   "/": true,
+   "/feed": true
+  }
+ }
+}
