@@ -1,0 +1,84 @@
+{
+ "updated": "2027-01-02T08:25:41.886953+00:00",
+ "feed_updated": "2027-01-02T08:06:07.427916Z",
+ "alerts": [
+  {
+   "areas": [
+    "Grad Zagreb",
+    "Zagrebačka"
+   ],
+   "event": "Yellow wind warning",
+   "level": "yellow",
+   "level_hr": "Žuto",
+   "rank": 1,
+   "type": "jak vjetar",
+   "onset": "2027-01-02T07:55:34+00:00",
+   "expires": "2027-01-02T19:59:59+00:00"
+  },
+  {
+   "areas": [
+    "Zagrebačka"
+   ],
+   "event": "Yellow snow/ice warning",
+   "level": "yellow",
+   "level_hr": "Žuto",
+   "rank": 1,
+   "type": "snijeg i poledica",
+   "onset": "2027-01-02T19:00:00+00:00",
+   "expires": "2027-01-03T04:59:59+00:00"
+  },
+  {
+   "areas": [
+    "Grad Zagreb"
+   ],
+   "event": "Yellow snow/ice warning",
+   "level": "yellow",
+   "level_hr": "Žuto",
+   "rank": 1,
+   "type": "snijeg i poledica",
+   "onset": "2027-01-02T20:00:00+00:00",
+   "expires": "2027-01-03T10:59:59+00:00"
+  },
+  {
+   "areas": [
+    "Zagrebačka"
+   ],
+   "event": "Yellow snow/ice warning",
+   "level": "yellow",
+   "level_hr": "Žuto",
+   "rank": 1,
+   "type": "snijeg i poledica",
+   "onset": "2027-01-03T05:00:00+00:00",
+   "expires": "2027-01-03T10:59:59+00:00"
+  }
+ ],
+ "areas_seen": [
+  "Bjelovarsko-bilogorska",
+  "Brodsko-posavska",
+  "Dubrovačko-neretvanska",
+  "Grad Zagreb",
+  "Istarska",
+  "Karlovačka",
+  "Koprivničko-križevačka",
+  "Krapinsko-zagorska",
+  "Kvarner i Kvarneric region",
+  "Ličko-senjska",
+  "Međimurska",
+  "Middle Dalmatia region",
+  "North Dalmatia region",
+  "Osječko-baranjska",
+  "Požeško-slavonska",
+  "Primorsko-goranska",
+  "Sisačko-moslavačka",
+  "South Dalmatia region",
+  "Splitsko-dalmatinska",
+  "Varaždinska",
+  "Velebit channel region",
+  "Virovitičko-podravska",
+  "Vukovarsko-srijemska",
+  "West Istrian coast region",
+  "Zadarska",
+  "Zagrebačka",
+  "Šibensko-kninska"
+ ]
+}

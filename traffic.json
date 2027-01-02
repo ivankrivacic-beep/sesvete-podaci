@@ -1,0 +1,61 @@
+{
+ "updated": "2027-01-02T08:25:41.970522+00:00",
+ "roads": {
+  "updated": "2.1.2027. 09:12",
+  "summary": "Pozivamo vozače da brzinu i način vožnje prilagode uvjetima na cestama, pripaze na sigurnosni razmak između vozila te zbog najavljenog snijega ne kreću na put bez zimske opreme.",
+  "local": [
+   "A3 Bregana-Lipovac zbog prometnog rasterećenja privoza čvoru Zagreb zapad (Jankomir) iz smjera Lipovca (A3) u smjeru Grada Zagreba, iz smjera Bregane (A3) i Maclja (A2) u smjeru Zagreba (most Sava - Jankomir), prometuje se jednim prometnim trakom uz privremenu regulaciju prometa",
+   "DC1: do 28. veljače zbog izvanrednog održavanja ceste kod trgovačkog centra u Zaprešiću vozi se uz privremenu regulaciju prometa"
+  ]
+ },
+ "closures": {
+  "total": 7,
+  "nearest": [
+   {
+    "street": "Ivanjorečka cesta",
+    "why": "radovi",
+    "until": "2027-01-03T03:00:00+00:00",
+    "km": 2.5
+   },
+   {
+    "street": "Sajmišna cesta",
+    "why": "radovi",
+    "until": "2027-01-02T13:00:00+00:00",
+    "km": 8.4
+   },
+   {
+    "street": "Velika cesta",
+    "why": "radovi",
+    "until": "2027-03-29T18:00:00+00:00",
+    "km": 11.8
+   },
+   {
+    "street": "Velika cesta",
+    "why": "radovi",
+    "until": "2027-03-15T14:24:00+00:00",
+    "km": 11.8
+   },
+   {
+    "street": "Horvaćanska cesta",
+    "why": "radovi",
+    "until": "2027-01-03T07:22:00+00:00",
+    "km": 12.8
+   },
+   {
+    "street": "Bijenik",
+    "why": "radovi",
+    "until": "2027-01-02T17:00:00+00:00",
+    "km": 13.1
+   },
+   {
+    "street": "Strmečka cesta",
+    "why": "radovi",
+    "until": "2027-01-03T07:22:00+00:00",
+    "km": 20.6
+   }
+  ]
+ },
+ "errors": [
+  "rail: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.hzpp.hr/hr/informacije?type=info\", waiting until \"networkidle\"\n"
+ ]
+}
